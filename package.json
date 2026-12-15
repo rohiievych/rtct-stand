@@ -1,0 +1,47 @@
+{
+  "name": "rtct-stand",
+  "version": "1.0.0",
+  "description": "Deterministic simulation stand for the RTCT dissertation",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.ui.json",
+    "build": "vite build",
+    "run": "node src/run.ts",
+    "ui": "vite build && vite preview",
+    "ui:dev": "vite",
+    "figures": "node src/figures.ts"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/d3-interpolate": "^3.0.4",
+    "@types/d3-selection": "^3.0.14",
+    "@types/d3-transition": "^3.0.9",
+    "@types/d3-zoom": "^3.0.9",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@mantine/core": "^9.9.0",
+    "@mantine/hooks": "^9.9.0",
+    "@observablehq/plot": "^0.6.19",
+    "@tabler/icons-react": "3.56.0",
+    "d3-interpolate": "^3.0.2",
+    "d3-selection": "^3.0.1",
+    "d3-transition": "^3.0.2",
+    "d3-zoom": "^3.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
