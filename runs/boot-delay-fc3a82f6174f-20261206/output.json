@@ -1,0 +1,275 @@
+{
+  "rows": [
+    {
+      "sigma": 0,
+      "tBoot": 0,
+      "onDemandRate": 4.66033777778,
+      "alwaysOnRandom": 6,
+      "randomCost": 4.66033777778,
+      "periodicCost": 4.66033777778,
+      "ratio": 1
+    },
+    {
+      "sigma": 0,
+      "tBoot": 1,
+      "onDemandRate": 6.26751929118,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 2,
+      "onDemandRate": 8.0436076419,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 4,
+      "onDemandRate": 12.2215204515,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 6,
+      "onDemandRate": 17.5112907034,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 8,
+      "onDemandRate": 24.4248865377,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 10,
+      "onDemandRate": 33.8455907115,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 12,
+      "onDemandRate": 47.4391839555,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 15,
+      "onDemandRate": 84.7359340097,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 18,
+      "onDemandRate": 195.878124167,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 20,
+      "onDemandRate": 629.520160859,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 25,
+      "onDemandRate": null,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 30,
+      "onDemandRate": null,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 45,
+      "onDemandRate": null,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 0,
+      "tBoot": 60,
+      "onDemandRate": null,
+      "alwaysOnRandom": 6,
+      "randomCost": 6,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.28746032715
+    },
+    {
+      "sigma": 1,
+      "tBoot": 0,
+      "onDemandRate": 4.66033777778,
+      "alwaysOnRandom": 10,
+      "randomCost": 4.66033777778,
+      "periodicCost": 4.66033777778,
+      "ratio": 1
+    },
+    {
+      "sigma": 1,
+      "tBoot": 1,
+      "onDemandRate": 5.77144888889,
+      "alwaysOnRandom": 10,
+      "randomCost": 5.77144888889,
+      "periodicCost": 4.66033777778,
+      "ratio": 1.2384185791
+    },
+    {
+      "sigma": 1,
+      "tBoot": 2,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 4,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 6,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 8,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 10,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 12,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 15,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 18,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 20,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 25,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 30,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 45,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    },
+    {
+      "sigma": 1,
+      "tBoot": 60,
+      "onDemandRate": null,
+      "alwaysOnRandom": 10,
+      "randomCost": 10,
+      "periodicCost": 4.66033777778,
+      "ratio": 2.14576721191
+    }
+  ],
+  "pMinAtReference": 0.19849628682
+}

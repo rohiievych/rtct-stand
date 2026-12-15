@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="147.06666666666666" y1="16" x2="147.06666666666666" y2="344" stroke="#e3e3e3"/>
+<text x="147.06666666666666" y="362" text-anchor="middle">5</text>
+<line x1="238.4" y1="16" x2="238.4" y2="344" stroke="#e3e3e3"/>
+<text x="238.4" y="362" text-anchor="middle">10</text>
+<line x1="329.73333333333335" y1="16" x2="329.73333333333335" y2="344" stroke="#e3e3e3"/>
+<text x="329.73333333333335" y="362" text-anchor="middle">15</text>
+<line x1="421.06666666666666" y1="16" x2="421.06666666666666" y2="344" stroke="#e3e3e3"/>
+<text x="421.06666666666666" y="362" text-anchor="middle">20</text>
+<line x1="512.4000000000001" y1="16" x2="512.4000000000001" y2="344" stroke="#e3e3e3"/>
+<text x="512.4000000000001" y="362" text-anchor="middle">25</text>
+<line x1="603.7333333333333" y1="16" x2="603.7333333333333" y2="344" stroke="#e3e3e3"/>
+<text x="603.7333333333333" y="362" text-anchor="middle">30</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-8</tspan></text>
+<line x1="74" y1="303" x2="622" y2="303" stroke="#e3e3e3"/>
+<text x="68" y="307" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-7</tspan></text>
+<line x1="74" y1="262" x2="622" y2="262" stroke="#e3e3e3"/>
+<text x="68" y="266" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-6</tspan></text>
+<line x1="74" y1="221" x2="622" y2="221" stroke="#e3e3e3"/>
+<text x="68" y="225" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-5</tspan></text>
+<line x1="74" y1="180" x2="622" y2="180" stroke="#e3e3e3"/>
+<text x="68" y="184" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-4</tspan></text>
+<line x1="74" y1="139" x2="622" y2="139" stroke="#e3e3e3"/>
+<text x="68" y="143" text-anchor="end">0,001</text>
+<line x1="74" y1="98" x2="622" y2="98" stroke="#e3e3e3"/>
+<text x="68" y="102" text-anchor="end">0,01</text>
+<line x1="74" y1="57" x2="622" y2="57" stroke="#e3e3e3"/>
+<text x="68" y="61" text-anchor="end">0,1</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">1</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">розмір комітету c</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">частота захоплення комітету</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M74.00,69.25 L110.53,106.20 L183.60,176.04" fill="none" stroke="rgb(0,0,0)" stroke-width="0.01" clip-path="url(#plot)"/>
+<circle cx="74" cy="69.24670316003437" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="110.53333333333333" cy="106.19903456709375" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="183.60000000000002" cy="176.04060757211897" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,69.34 L110.53,106.64 L183.60,175.26 L329.73,305.74 L622.00,559.79" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M74.00,54.09 L110.53,78.48 L183.60,123.07 L329.73,206.88" fill="none" stroke="rgb(89,89,89)" stroke-width="0.01" clip-path="url(#plot)"/>
+<rect x="70.8" y="50.88857739370967" width="6.4" height="6.4" fill="rgb(89,89,89)" stroke="black" stroke-width="0.8"/>
+<rect x="107.33333333333333" y="75.28346507238801" width="6.4" height="6.4" fill="rgb(89,89,89)" stroke="black" stroke-width="0.8"/>
+<rect x="180.40000000000003" y="119.86986677391384" width="6.4" height="6.4" fill="rgb(89,89,89)" stroke="black" stroke-width="0.8"/>
+<rect x="326.53333333333336" y="203.6794317996311" width="6.4" height="6.4" fill="rgb(89,89,89)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,54.16 L110.53,78.63 L183.60,122.92 L329.73,203.71 L622.00,358.63" fill="none" stroke="rgb(89,89,89)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M74.00,38.74 L110.53,50.52 L183.60,73.57 L329.73,115.11 L622.00,187.30" fill="none" stroke="rgb(153,153,153)" stroke-width="0.01" clip-path="url(#plot)"/>
+<path d="M74,34.896920325541174 L77.52,41.29692032554118 L70.48,41.29692032554118 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M110.53333333333333,46.678896978134645 L114.05333333333333,53.07889697813465 L107.01333333333334,53.07889697813465 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M183.60000000000002,69.72653002050518 L187.12000000000003,76.12653002050519 L180.08,76.12653002050519 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M329.73333333333335,111.27476264299972 L333.25333333333333,117.67476264299972 L326.21333333333337,117.67476264299972 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M622,183.46004807824906 L625.52,189.86004807824906 L618.48,189.86004807824906 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,38.76 L110.53,50.50 L183.60,73.64 L329.73,114.98 L622.00,187.52" fill="none" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="82" y="222" width="228.79999999999998" height="114" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="88" y1="234" x2="114" y2="234" stroke="rgb(0,0,0)" stroke-width="0.01"/>
+<circle cx="101" cy="234" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="238">виміряно, p = 0,05</text>
+<line x1="88" y1="252" x2="114" y2="252" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<text x="120" y="256">біноміальний хвіст, p = 0,05</text>
+<line x1="88" y1="270" x2="114" y2="270" stroke="rgb(89,89,89)" stroke-width="0.01"/>
+<rect x="97.8" y="266.8" width="6.4" height="6.4" fill="rgb(89,89,89)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="274">виміряно, p = 0,10</text>
+<line x1="88" y1="288" x2="114" y2="288" stroke="rgb(89,89,89)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<text x="120" y="292">біноміальний хвіст, p = 0,10</text>
+<line x1="88" y1="306" x2="114" y2="306" stroke="rgb(153,153,153)" stroke-width="0.01"/>
+<path d="M101,302.16 L104.52,308.56 L97.48,308.56 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="120" y="310">виміряно, p = 0,20</text>
+<line x1="88" y1="324" x2="114" y2="324" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<text x="120" y="328">біноміальний хвіст, p = 0,20</text>
+</svg>

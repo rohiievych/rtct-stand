@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="103.66162353398914" y1="16" x2="103.66162353398914" y2="344" stroke="#e3e3e3"/>
+<text x="103.66162353398914" y="362" text-anchor="middle">10</text>
+<line x1="250.76798435020405" y1="16" x2="250.76798435020405" y2="344" stroke="#e3e3e3"/>
+<text x="250.76798435020405" y="362" text-anchor="middle">20</text>
+<line x1="445.23201564979587" y1="16" x2="445.23201564979587" y2="344" stroke="#e3e3e3"/>
+<text x="445.23201564979587" y="362" text-anchor="middle">50</text>
+<line x1="592.3383764660108" y1="16" x2="592.3383764660108" y2="344" stroke="#e3e3e3"/>
+<text x="592.3383764660108" y="362" text-anchor="middle">100</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">0</text>
+<line x1="74" y1="252.18619611793707" x2="622" y2="252.18619611793707" stroke="#e3e3e3"/>
+<text x="68" y="256.1861961179371" text-anchor="end">0,1</text>
+<line x1="74" y1="160.37239223587417" x2="622" y2="160.37239223587417" stroke="#e3e3e3"/>
+<text x="68" y="164.37239223587417" text-anchor="end">0,2</text>
+<line x1="74" y1="68.55858835381122" x2="622" y2="68.55858835381122" stroke="#e3e3e3"/>
+<text x="68" y="72.55858835381122" text-anchor="end">0,3</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">кількість каналів супротивника M</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">частка впливу за квотою</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M103.66,299.52 L250.77,259.15 L445.23,157.71 L592.34,34.26" fill="none" stroke="rgb(0,0,0)" stroke-width="2.2" clip-path="url(#plot)"/>
+<path d="M103.66,302.84 L250.77,264.20 L445.23,163.35 L592.34,39.73" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="103.66162353398914" cy="302.8403957963527" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="250.76798435020405" cy="264.20060305903326" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="445.23201564979587" cy="163.35396066170853" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="592.3383764660108" cy="39.730550128000914" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M103.66,303.58 L250.77,264.61 L445.23,165.29 L592.34,40.58" fill="none" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="100.46162353398914" y="300.3828240598014" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="247.56798435020406" y="261.41494643812126" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="442.0320156497959" y="162.08572724812544" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="589.1383764660108" y="37.382806604436595" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M103.66,338.46 L250.77,332.40 L445.23,317.08 L592.34,286.43" fill="none" stroke="rgb(128,128,128)" stroke-width="1.4" clip-path="url(#plot)"/>
+<path d="M103.66162353398914,334.6178926285397 L107.18162353398914,341.0178926285397 L100.14162353398915,341.0178926285397 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M250.76798435020405,328.55592218295357 L254.28798435020406,334.95592218295354 L247.24798435020404,334.95592218295354 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M445.23201564979587,313.2416109315204 L448.75201564979585,319.6416109315204 L441.7120156497959,319.6416109315204 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M592.3383764660108,282.594300938888 L595.8583764660108,288.994300938888 L588.8183764660108,288.994300938888 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M103.66,302.62 L250.77,263.28 L445.23,162.71 L592.34,38.59" fill="none" stroke="rgb(38,38,38)" stroke-width="1.4" stroke-dasharray="2,2" clip-path="url(#plot)"/>
+<path d="M103.66162353398914,298.4552564171119 L106.86162353398915,302.61525641711194 L103.66162353398914,306.77525641711196 L100.46162353398914,302.61525641711194 Z" fill="rgb(38,38,38)" stroke="black" stroke-width="0.8"/>
+<path d="M250.76798435020405,259.11806758953696 L253.96798435020403,263.278067589537 L250.76798435020405,267.438067589537 L247.56798435020406,263.278067589537 Z" fill="rgb(38,38,38)" stroke="black" stroke-width="0.8"/>
+<path d="M445.23201564979587,158.55234236287092 L448.43201564979586,162.7123423628709 L445.23201564979587,166.8723423628709 L442.0320156497959,162.7123423628709 Z" fill="rgb(38,38,38)" stroke="black" stroke-width="0.8"/>
+<path d="M592.3383764660108,34.42686490423935 L595.5383764660108,38.58686490423935 L592.3383764660108,42.746864904239345 L589.1383764660108,38.58686490423935 Z" fill="rgb(38,38,38)" stroke="black" stroke-width="0.8"/>
+<path d="M103.66,338.59 L250.77,332.74 L445.23,317.64 L592.34,287.62" fill="none" stroke="rgb(179,179,179)" stroke-width="1.4" clip-path="url(#plot)"/>
+<rect x="100.46162353398914" y="335.3858288734613" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="247.56798435020406" y="329.5430099910241" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="442.0320156497959" y="314.4373774749135" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="589.1383764660108" y="284.4187760686595" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="82" y="24" width="255.2" height="114" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="88" y1="36" x2="114" y2="36" stroke="rgb(0,0,0)" stroke-width="2.2"/>
+<text x="120" y="40">межа η·M/(η·M + (1 − ε<tspan dy="0.3em" font-size="75%">max</tspan><tspan dy="-0.3em">​</tspan>)·k<tspan dy="0.3em" font-size="75%">h</tspan><tspan dy="-0.3em">​</tspan>)</text>
+<line x1="88" y1="54" x2="114" y2="54" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="101" cy="54" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="58">фіксована множина</text>
+<line x1="88" y1="72" x2="114" y2="72" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<rect x="97.8" y="68.8" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="76">ротація «сіра зона»</text>
+<line x1="88" y1="90" x2="114" y2="90" stroke="rgb(128,128,128)" stroke-width="1.4"/>
+<path d="M101,86.16 L104.52,92.56 L97.48,92.56 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="94">максимальне розщеплення</text>
+<line x1="88" y1="108" x2="114" y2="108" stroke="rgb(38,38,38)" stroke-width="1.4" stroke-dasharray="2,2"/>
+<path d="M101,103.84 L104.2,108 L101,112.16 L97.8,108 Z" fill="rgb(38,38,38)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="112">усі ідентичності поспіль</text>
+<line x1="88" y1="126" x2="114" y2="126" stroke="rgb(179,179,179)" stroke-width="1.4"/>
+<rect x="97.8" y="122.8" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="120" y="130">вилучення і повторний вхід</text>
+</svg>

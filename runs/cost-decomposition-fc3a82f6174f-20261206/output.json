@@ -1,0 +1,89 @@
+{
+  "meanLoad": 1165.08444444,
+  "compute": [
+    {
+      "gamma": 1,
+      "channels": 1222,
+      "rentPerDay": 295.62624,
+      "energyPerDay": 2.113929216,
+      "totalPerDay": 297.740169216
+    },
+    {
+      "gamma": 2,
+      "channels": 1222,
+      "rentPerDay": 147.81312,
+      "energyPerDay": 2.113929216,
+      "totalPerDay": 149.927049216
+    },
+    {
+      "gamma": 5,
+      "channels": 1222,
+      "rentPerDay": 59.125248,
+      "energyPerDay": 2.113929216,
+      "totalPerDay": 61.239177216
+    },
+    {
+      "gamma": 10,
+      "channels": 1222,
+      "rentPerDay": 29.562624,
+      "energyPerDay": 2.113929216,
+      "totalPerDay": 31.676553216
+    }
+  ],
+  "grey": {
+    "channels": 421,
+    "rentPerDay": 101.84832,
+    "energyPerDay": 0.704643072
+  },
+  "tEvictHours": 3,
+  "sustained": [
+    {
+      "tRegenHours": 0,
+      "measuredShare": 1,
+      "predictedShare": 1,
+      "evictionsPerResourcePerDay": 7.98955833333
+    },
+    {
+      "tRegenHours": 1,
+      "measuredShare": 0.750421251942,
+      "predictedShare": 0.75,
+      "evictionsPerResourcePerDay": 5.99408
+    },
+    {
+      "tRegenHours": 3,
+      "measuredShare": 0.501035130907,
+      "predictedShare": 0.5,
+      "evictionsPerResourcePerDay": 4.000045
+    },
+    {
+      "tRegenHours": 6,
+      "measuredShare": 0.334503425353,
+      "predictedShare": 0.333333333333,
+      "evictionsPerResourcePerDay": 2.67298
+    },
+    {
+      "tRegenHours": 12,
+      "measuredShare": 0.201543880874,
+      "predictedShare": 0.2,
+      "evictionsPerResourcePerDay": 1.610385
+    },
+    {
+      "tRegenHours": 24,
+      "measuredShare": 0.112800301685,
+      "predictedShare": 0.111111111111,
+      "evictionsPerResourcePerDay": 0.90118
+    },
+    {
+      "tRegenHours": 48,
+      "measuredShare": 0.0613431200029,
+      "predictedShare": 0.0588235294118,
+      "evictionsPerResourcePerDay": 0.489593333333
+    },
+    {
+      "tRegenHours": 72,
+      "measuredShare": 0.0415771703591,
+      "predictedShare": 0.04,
+      "evictionsPerResourcePerDay": 0.333333333333
+    }
+  ]
+}

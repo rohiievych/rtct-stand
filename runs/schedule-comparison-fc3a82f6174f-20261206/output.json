@@ -1,0 +1,1219 @@
+{
+  "rows": [
+    {
+      "schedule": "random",
+      "k": 250,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.290033302088,
+        "missRate": 0.00017524446603,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199721,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.283922435844,
+        "missRate": 0.020553672373,
+        "evictionsPerIdentityPer20h": 0.0004,
+        "challenges": 199721,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 250,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.290490182691,
+        "missRate": 0.000055,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.288352099336,
+        "missRate": 0.00719,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "periodic-sync",
+      "k": 250,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 57,
+        "meanBusy": 0.290345406782,
+        "missRate": 0.0005,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 12
+      },
+      "survive": {
+        "channels": 21,
+        "meanBusy": 0.0969604883966,
+        "missRate": 0.666765,
+        "evictionsPerIdentityPer20h": 0.0019,
+        "challenges": 200000,
+        "probes": 10,
+        "policy": "grey",
+        "greyChannels": 21,
+        "edfChannels": 51
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 500,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.578990757679,
+        "missRate": 0.000477482911138,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198960,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.547002915494,
+        "missRate": 0.0555991154001,
+        "evictionsPerIdentityPer20h": 0.0026,
+        "challenges": 198960,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 500,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.582268974291,
+        "missRate": 0.00005,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.573808749335,
+        "missRate": 0.01474,
+        "evictionsPerIdentityPer20h": 0.0001,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "periodic-sync",
+      "k": 500,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 108,
+        "meanBusy": 0.581997681749,
+        "missRate": 0.000575,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 14
+      },
+      "survive": {
+        "channels": 38,
+        "meanBusy": 0.193345417841,
+        "missRate": 0.667135,
+        "evictionsPerIdentityPer20h": 0.0093,
+        "challenges": 200000,
+        "probes": 12,
+        "policy": "grey",
+        "greyChannels": 38,
+        "edfChannels": 102
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 1000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 3,
+        "meanBusy": 1.16977462804,
+        "missRate": 0.0000695880388102,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 201184,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.38870243985,
+        "missRate": 0.666628558931,
+        "evictionsPerIdentityPer20h": 0.0024,
+        "challenges": 201184,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 1000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 2,
+        "meanBusy": 1.1622476524,
+        "missRate": 0.00051,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.385223611253,
+        "missRate": 0.666695,
+        "evictionsPerIdentityPer20h": 0.0005,
+        "challenges": 200000,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic-sync",
+      "k": 1000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 209,
+        "meanBusy": 1.1619092239,
+        "missRate": 0.000735,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 16
+      },
+      "survive": {
+        "channels": 72,
+        "meanBusy": 0.384842203963,
+        "missRate": 0.667005,
+        "evictionsPerIdentityPer20h": 0.0067,
+        "challenges": 200000,
+        "probes": 14,
+        "policy": "grey",
+        "greyChannels": 72,
+        "edfChannels": 202
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 2000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 4,
+        "meanBusy": 2.32273268788,
+        "missRate": 0.0000700995413487,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199716,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.773524275091,
+        "missRate": 0.66684692263,
+        "evictionsPerIdentityPer20h": 0.0078,
+        "challenges": 199716,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 3
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 2000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 3,
+        "meanBusy": 2.32497901772,
+        "missRate": 0.000515,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.777339297158,
+        "missRate": 0.666685,
+        "evictionsPerIdentityPer20h": 0.0003,
+        "challenges": 200000,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 3
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 4000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 6,
+        "meanBusy": 4.64835689663,
+        "missRate": 0.000220667519246,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199395,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 1.55599203457,
+        "missRate": 0.66651621154,
+        "evictionsPerIdentityPer20h": 0.0026,
+        "challenges": 199395,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 3,
+        "edfChannels": 5
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 4000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 6,
+        "meanBusy": 4.66222924979,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 1.56686088589,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 3,
+        "edfChannels": 5
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 8000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 11,
+        "meanBusy": 9.31911590766,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200183,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 5,
+        "meanBusy": 3.10241184966,
+        "missRate": 0.666545111223,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200183,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 5,
+        "edfChannels": 9
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 8000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 10,
+        "meanBusy": 9.30995282463,
+        "missRate": 0.000065,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 3.08366532132,
+        "missRate": 0.66669,
+        "evictionsPerIdentityPer20h": 0.0004,
+        "challenges": 200000,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 4,
+        "edfChannels": 9
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 16000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 20,
+        "meanBusy": 18.6581535149,
+        "missRate": 0.000137378076957,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320284,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 8,
+        "meanBusy": 6.23139790958,
+        "missRate": 0.666464762523,
+        "evictionsPerIdentityPer20h": 0.0001875,
+        "challenges": 320284,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 8,
+        "edfChannels": 18
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 16000,
+      "sigma": 0,
+      "delta": 21.1303902314,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 19,
+        "meanBusy": 18.6314994334,
+        "missRate": 0.000675,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320000,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 7,
+        "meanBusy": 6.22164944288,
+        "missRate": 0.666678125,
+        "evictionsPerIdentityPer20h": 0.0001875,
+        "challenges": 320000,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 7,
+        "edfChannels": 18
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 250,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.290432007592,
+        "missRate": 0.000290405115136,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199721,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.284281568544,
+        "missRate": 0.0420786997862,
+        "evictionsPerIdentityPer20h": 0.0015,
+        "challenges": 199721,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 250,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.290885686495,
+        "missRate": 0.000015,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.290246175136,
+        "missRate": 0.00441,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 500,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 3,
+        "meanBusy": 0.579375053715,
+        "missRate": 0.00000502613590671,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198960,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.193567467453,
+        "missRate": 0.666505830318,
+        "evictionsPerIdentityPer20h": 0.0002,
+        "challenges": 198960,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 500,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.582410072939,
+        "missRate": 0.000035,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.578450920352,
+        "missRate": 0.013775,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "edf",
+        "greyChannels": 2,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 1000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 3,
+        "meanBusy": 1.17061013269,
+        "missRate": 0.000576586607285,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 201184,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.389885114643,
+        "missRate": 0.666648441228,
+        "evictionsPerIdentityPer20h": 0.0042,
+        "challenges": 201184,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 1000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 2,
+        "meanBusy": 1.16356641128,
+        "missRate": 0.00069,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.386788999387,
+        "missRate": 0.6667,
+        "evictionsPerIdentityPer20h": 0.0006,
+        "challenges": 200000,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 2000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 5,
+        "meanBusy": 2.32485020163,
+        "missRate": 0.000015021330289,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199716,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 0.775328490223,
+        "missRate": 0.666466382263,
+        "evictionsPerIdentityPer20h": 0.0004,
+        "challenges": 199716,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 3,
+        "edfChannels": 3
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 2000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 3,
+        "meanBusy": 2.32731743467,
+        "missRate": 0.000725,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.777023550702,
+        "missRate": 0.666685,
+        "evictionsPerIdentityPer20h": 0.0003,
+        "challenges": 200000,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 3
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 4000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 7,
+        "meanBusy": 4.64690761299,
+        "missRate": 0.000366107475112,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199395,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 1.55267648348,
+        "missRate": 0.666430953635,
+        "evictionsPerIdentityPer20h": 0.0007,
+        "challenges": 199395,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 4,
+        "edfChannels": 5
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 4000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 6,
+        "meanBusy": 4.66128351381,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 1.56014563868,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 3,
+        "edfChannels": 5
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 8000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 12,
+        "meanBusy": 9.32357558737,
+        "missRate": 0.000124885729557,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200183,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 5,
+        "meanBusy": 3.10697179072,
+        "missRate": 0.666674992382,
+        "evictionsPerIdentityPer20h": 0.0047,
+        "challenges": 200183,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 5,
+        "edfChannels": 10
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 8000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 10,
+        "meanBusy": 9.31536536137,
+        "missRate": 0.00005,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 3.09520270822,
+        "missRate": 0.666715,
+        "evictionsPerIdentityPer20h": 0.0009,
+        "challenges": 200000,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 4,
+        "edfChannels": 9
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 16000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 21,
+        "meanBusy": 18.6542989002,
+        "missRate": 0.000549512307827,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320284,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 9,
+        "meanBusy": 6.22778602952,
+        "missRate": 0.666417929088,
+        "evictionsPerIdentityPer20h": 0.0005,
+        "challenges": 320284,
+        "probes": 8,
+        "policy": "grey",
+        "greyChannels": 9,
+        "edfChannels": 19
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 16000,
+      "sigma": 0.5,
+      "delta": 13.6623471157,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 19,
+        "meanBusy": 18.6355567292,
+        "missRate": 0.000778125,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320000,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 7,
+        "meanBusy": 6.2176609797,
+        "missRate": 0.666678125,
+        "evictionsPerIdentityPer20h": 0.0001875,
+        "challenges": 320000,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 7,
+        "edfChannels": 18
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 250,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 3,
+        "meanBusy": 0.290688568889,
+        "missRate": 0.00060584515399,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199721,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.0968796842667,
+        "missRate": 0.666925360878,
+        "evictionsPerIdentityPer20h": 0.0096,
+        "challenges": 199721,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 250,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 1,
+        "meanBusy": 0.291271111111,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.0970893994667,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "grey",
+        "greyChannels": 1,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 500,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 4,
+        "meanBusy": 0.579323676445,
+        "missRate": 0.000326698833936,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198960,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.557254064356,
+        "missRate": 0.0384097305991,
+        "evictionsPerIdentityPer20h": 0.0015,
+        "challenges": 198960,
+        "probes": 2,
+        "policy": "edf",
+        "greyChannels": 3,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 500,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 1,
+        "meanBusy": 0.582542222223,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.194178798933,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "grey",
+        "greyChannels": 1,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 1000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 5,
+        "meanBusy": 1.17140502756,
+        "missRate": 0.000492086845872,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 201184,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 0.390425622756,
+        "missRate": 0.666867146493,
+        "evictionsPerIdentityPer20h": 0.0094,
+        "challenges": 201184,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 3,
+        "edfChannels": 3
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 1000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 2,
+        "meanBusy": 1.16508444444,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.388357597867,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "grey",
+        "greyChannels": 1,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 2000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 7,
+        "meanBusy": 2.32600953741,
+        "missRate": 0.000365519037033,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199716,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 0.775736524801,
+        "missRate": 0.666616595566,
+        "evictionsPerIdentityPer20h": 0.0051,
+        "challenges": 199716,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 4,
+        "edfChannels": 4
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 2000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 3,
+        "meanBusy": 2.33016888891,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 1,
+        "meanBusy": 0.776330717867,
+        "missRate": 0.666835,
+        "evictionsPerIdentityPer20h": 0.0033,
+        "challenges": 200000,
+        "probes": 1,
+        "policy": "grey",
+        "greyChannels": 1,
+        "edfChannels": 1
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 4000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 10,
+        "meanBusy": 4.64523828337,
+        "missRate": 0.000215652348354,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199395,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 6,
+        "meanBusy": 1.54995843982,
+        "missRate": 0.66640587778,
+        "evictionsPerIdentityPer20h": 0.0016,
+        "challenges": 199395,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 6,
+        "edfChannels": 6
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 4000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 5,
+        "meanBusy": 4.66033777784,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 1.55343039147,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 2,
+        "policy": "grey",
+        "greyChannels": 2,
+        "edfChannels": 2
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 8000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 14,
+        "meanBusy": 9.3205823488,
+        "missRate": 0.000924154398725,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200183,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 7,
+        "meanBusy": 3.1075598336,
+        "missRate": 0.666899786695,
+        "evictionsPerIdentityPer20h": 0.01,
+        "challenges": 200183,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 7,
+        "edfChannels": 10
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 8000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 10,
+        "meanBusy": 9.32067555538,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 3.10686078295,
+        "missRate": 0.66667,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200000,
+        "probes": 4,
+        "policy": "grey",
+        "greyChannels": 4,
+        "edfChannels": 4
+      }
+    },
+    {
+      "schedule": "random",
+      "k": 16000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 24,
+        "meanBusy": 18.6471765333,
+        "missRate": 0.000574490140001,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320284,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 11,
+        "meanBusy": 6.22178395022,
+        "missRate": 0.666533451562,
+        "evictionsPerIdentityPer20h": 0.0040625,
+        "challenges": 320284,
+        "probes": 8,
+        "policy": "grey",
+        "greyChannels": 11,
+        "edfChannels": 18
+      }
+    },
+    {
+      "schedule": "periodic",
+      "k": 16000,
+      "sigma": 1,
+      "delta": 6.194304,
+      "m": 22,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 19,
+        "meanBusy": 18.6413511125,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320000,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 7,
+        "meanBusy": 6.21374486758,
+        "missRate": 0.66666875,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 320000,
+        "probes": 6,
+        "policy": "grey",
+        "greyChannels": 7,
+        "edfChannels": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="464" viewBox="0 0 640 464" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="464" fill="white"/>
+<line x1="96.15121415410044" y1="16" x2="96.15121415410044" y2="344" stroke="#e3e3e3"/>
+<text x="96.15121415410044" y="362" text-anchor="middle">1</text>
+<line x1="206.0098164027718" y1="16" x2="206.0098164027718" y2="344" stroke="#e3e3e3"/>
+<text x="206.0098164027718" y="362" text-anchor="middle">2</text>
+<line x1="351.2349891803464" y1="16" x2="351.2349891803464" y2="344" stroke="#e3e3e3"/>
+<text x="351.2349891803464" y="362" text-anchor="middle">5</text>
+<line x1="461.0935914290178" y1="16" x2="461.0935914290178" y2="344" stroke="#e3e3e3"/>
+<text x="461.0935914290178" y="362" text-anchor="middle">10</text>
+<line x1="570.9521936776891" y1="16" x2="570.9521936776891" y2="344" stroke="#e3e3e3"/>
+<text x="570.9521936776891" y="362" text-anchor="middle">20</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">0</text>
+<line x1="74" y1="289.3333333333333" x2="622" y2="289.3333333333333" stroke="#e3e3e3"/>
+<text x="68" y="293.3333333333333" text-anchor="end">0,1</text>
+<line x1="74" y1="234.66666666666666" x2="622" y2="234.66666666666666" stroke="#e3e3e3"/>
+<text x="68" y="238.66666666666666" text-anchor="end">0,2</text>
+<line x1="74" y1="179.99999999999997" x2="622" y2="179.99999999999997" stroke="#e3e3e3"/>
+<text x="68" y="183.99999999999997" text-anchor="end">0,3</text>
+<line x1="74" y1="125.33333333333331" x2="622" y2="125.33333333333331" stroke="#e3e3e3"/>
+<text x="68" y="129.33333333333331" text-anchor="end">0,4</text>
+<line x1="74" y1="70.66666666666663" x2="622" y2="70.66666666666663" stroke="#e3e3e3"/>
+<text x="68" y="74.66666666666663" text-anchor="end">0,5</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">0,6</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">середня тривалість сесії, год</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">частка впливу супротивника</text>
+<line x1="74" y1="162.03881566557334" x2="622" y2="162.03881566557334" stroke="black" stroke-dasharray="2,3"/>
+<text x="98" y="175.03881566557334" font-size="11">межа за доступності 0,5: 0,333</text>
+<line x1="74" y1="225.35921993504" x2="622" y2="225.35921993504" stroke="black" stroke-dasharray="2,3"/>
+<text x="98" y="238.35921993504" font-size="11">межа за доступності 0,9: 0,217</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M96.15,105.68 L380.13,140.49 L599.85,155.31" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="96.15121415410044" cy="105.68499812205334" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="380.1315813485568" cy="140.49405757806664" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="599.8487858458994" cy="155.30844186734663" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M96.15,71.60 L380.13,121.61 L599.85,145.68" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<rect x="92.95121415410044" y="68.40343364111997" width="6.4" height="6.4" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<rect x="376.9315813485568" y="118.41169726046668" width="6.4" height="6.4" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<rect x="596.6487858458994" y="142.47705278053337" width="6.4" height="6.4" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M96.15,54.60 L380.13,103.21 L599.85,139.56" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<path d="M96.15121415410044,50.756833345559954 L99.67121415410044,57.15683334555996 L92.63121415410045,57.15683334555996 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M380.1315813485568,99.37418925433332 L383.65158134855676,105.77418925433332 L376.6115813485568,105.77418925433332 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M599.8487858458994,135.72179394740002 L603.3687858458994,142.12179394740002 L596.3287858458995,142.12179394740002 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M96.15,217.50 L380.13,219.95 L599.85,223.53" fill="none" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<circle cx="96.15121415410044" cy="217.50013613989333" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="380.1315813485568" cy="219.94619838396" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="599.8487858458994" cy="223.52943688386665" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M96.15,219.26 L380.13,216.84 L599.85,220.54" fill="none" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="92.95121415410044" y="216.06421657790668" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="376.9315813485568" y="213.63681198353333" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="596.6487858458994" y="217.33669166060002" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M96.15,222.25 L380.13,215.24 L599.85,217.97" fill="none" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M96.15121415410044,218.40786682584 L99.67121415410044,224.80786682584 L92.63121415410045,224.80786682584 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M380.1315813485568,211.39884323575998 L383.65158134855676,217.79884323576 L376.6115813485568,217.79884323576 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M599.8487858458994,214.12634773357334 L603.3687858458994,220.52634773357335 L596.3287858458995,220.52634773357335 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<line x1="80" y1="404" x2="106" y2="404" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="93" cy="404" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="112" y="408">форма 0,30, доступність 0,5</text>
+<line x1="354" y1="404" x2="380" y2="404" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<rect x="363.8" y="400.8" width="6.4" height="6.4" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="386" y="408">форма 0,45, доступність 0,5</text>
+<line x1="80" y1="422" x2="106" y2="422" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<path d="M93,418.16 L96.52,424.56 L89.48,424.56 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="112" y="426">форма 0,60, доступність 0,5</text>
+<line x1="354" y1="422" x2="380" y2="422" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<circle cx="367" cy="422" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="386" y="426">форма 0,30, доступність 0,9</text>
+<line x1="80" y1="440" x2="106" y2="440" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<rect x="89.8" y="436.8" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="112" y="444">форма 0,45, доступність 0,9</text>
+<line x1="354" y1="440" x2="380" y2="440" stroke="rgb(140,140,140)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<path d="M367,436.16 L370.52,442.56 L363.48,442.56 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="386" y="444">форма 0,60, доступність 0,9</text>
+</svg>

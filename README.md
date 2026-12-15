@@ -50,7 +50,12 @@ https://rohiievych.github.io/rtct-stand/ui/ (the UI runs entirely in the browser
 * `runs/<runId>/manifest.json` stores parameters, seed, code hash, Node version and the SHA-256 of the
   canonical output; `output.json` holds the data. Figures read only run outputs and record their source
   runId in `figures/index.json`.
-* Official runs are in `runs/`: series of 2026-12-06 (seed `20261206`) and the shared-check series (seed `20261210`).
+* Official runs: all 24 in `runs/` were made from the initial commit `fc3a82f6174f`. Series of 2026-12-06, seed `20261206`:
+  `reference-point`, `self-check`, `schedule-comparison`, `deadline-ablation`, `complexity-ablation`, `false-positives`, `boot-delay`,
+  `capacity-scaling`, `cost-decomposition`, `feasible-region`, `derivative-attacks`. Shared-check series, seed `20261210`:
+  `shared-control`, `shared-vs-independent`, `hardware-advantage`, `quota-rotation`, `honest-majority`, `rental-on-demand`,
+  `feasible-region-shared`, `beacon-skew`, `honest-churn-quota`, `eclipse-shared`, `quota-retention`, `hold-rent-handoff`,
+  `committee-large`.
 
 ## Visual stand (UI)
 

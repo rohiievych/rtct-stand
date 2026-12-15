@@ -1,0 +1,1781 @@
+{
+  "eta": 5.03787761484,
+  "window": 21.1303902314,
+  "tValid": 83.88608,
+  "control": [
+    {
+      "channels": 0,
+      "mean": 0,
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "official": 0,
+      "officialWithinReplicateRange": true
+    },
+    {
+      "channels": 1,
+      "mean": 0.116879139756,
+      "min": 0.00279524807827,
+      "median": 0.0128296507484,
+      "max": 0.901810584958,
+      "official": 0.004,
+      "officialWithinReplicateRange": true
+    },
+    {
+      "channels": 2,
+      "mean": 0.645592158379,
+      "min": 0.00697350069735,
+      "median": 0.910804931109,
+      "max": 0.940648723257,
+      "official": 0.906,
+      "officialWithinReplicateRange": true
+    },
+    {
+      "channels": 4,
+      "mean": 0.934189202985,
+      "min": 0.918513223731,
+      "median": 0.934322033898,
+      "max": 0.955808980756,
+      "official": 0.938,
+      "officialWithinReplicateRange": true
+    },
+    {
+      "channels": 8,
+      "mean": 0.99967635689,
+      "min": 0.997846374731,
+      "median": 1,
+      "max": 1,
+      "official": 1,
+      "officialWithinReplicateRange": true
+    },
+    {
+      "channels": 16,
+      "mean": 1,
+      "min": 1,
+      "median": 1,
+      "max": 1,
+      "official": 1,
+      "officialWithinReplicateRange": true
+    }
+  ],
+  "controlConsistent": true,
+  "minimal": [
+    {
+      "scope": "independent",
+      "victims": 1,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 1,
+      "predicted": null,
+      "perVictimHijack": 1,
+      "vOverEta": 0.19849628682,
+      "bucketVOverEta": 1.58797029456
+    },
+    {
+      "scope": "independent",
+      "victims": 4,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 1,
+      "predicted": null,
+      "perVictimHijack": 0.25,
+      "vOverEta": 0.79398514728,
+      "bucketVOverEta": 6.35188117824
+    },
+    {
+      "scope": "independent",
+      "victims": 16,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": null,
+      "perVictimHijack": 0.0625,
+      "vOverEta": 3.17594058912,
+      "bucketVOverEta": 25.407524713
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "minChannelsHijack": 2,
+      "minChannelsFullEclipse": 5,
+      "predicted": null,
+      "perVictimHijack": 0.03125,
+      "vOverEta": 12.7037623565,
+      "bucketVOverEta": 101.630098852
+    },
+    {
+      "scope": "local",
+      "victims": 1,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": 4,
+      "perVictimHijack": 1,
+      "vOverEta": 0.19849628682,
+      "bucketVOverEta": 1.58797029456
+    },
+    {
+      "scope": "local",
+      "victims": 4,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": 4,
+      "perVictimHijack": 0.25,
+      "vOverEta": 0.79398514728,
+      "bucketVOverEta": 6.35188117824
+    },
+    {
+      "scope": "local",
+      "victims": 16,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": 4,
+      "perVictimHijack": 0.0625,
+      "vOverEta": 3.17594058912,
+      "bucketVOverEta": 25.407524713
+    },
+    {
+      "scope": "local",
+      "victims": 64,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": 4,
+      "perVictimHijack": 0.015625,
+      "vOverEta": 12.7037623565,
+      "bucketVOverEta": 101.630098852
+    },
+    {
+      "scope": "global",
+      "victims": 1,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 2,
+      "predicted": 4,
+      "perVictimHijack": 1,
+      "vOverEta": 0.19849628682,
+      "bucketVOverEta": 1.58797029456
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "minChannelsHijack": 1,
+      "minChannelsFullEclipse": 7,
+      "predicted": 13,
+      "perVictimHijack": 0.25,
+      "vOverEta": 0.79398514728,
+      "bucketVOverEta": 6.35188117824
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "minChannelsHijack": 2,
+      "minChannelsFullEclipse": 25,
+      "predicted": 51,
+      "perVictimHijack": 0.125,
+      "vOverEta": 3.17594058912,
+      "bucketVOverEta": 25.407524713
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "minChannelsHijack": 7,
+      "minChannelsFullEclipse": 96,
+      "predicted": 204,
+      "perVictimHijack": 0.109375,
+      "vOverEta": 12.7037623565,
+      "bucketVOverEta": 101.630098852
+    }
+  ],
+  "curves": [
+    {
+      "scope": "independent",
+      "victims": 1,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0265416015286,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "independent",
+      "victims": 1,
+      "channels": 1,
+      "hijackedShare": 0.994132078176,
+      "fullEclipseShare": 0.994132078176,
+      "blockedShare": 0.005836373111,
+      "hijackedMinReplicate": 0.985242445538,
+      "hijackedMaxReplicate": 0.998632946001
+    },
+    {
+      "scope": "independent",
+      "victims": 4,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0267655342675,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "independent",
+      "victims": 4,
+      "channels": 1,
+      "hijackedShare": 0.977772925944,
+      "fullEclipseShare": 0.977772925944,
+      "blockedShare": 0.0222191314023,
+      "hijackedMinReplicate": 0.97201946472,
+      "hijackedMaxReplicate": 0.981181390486
+    },
+    {
+      "scope": "independent",
+      "victims": 16,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0266388192946,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "independent",
+      "victims": 16,
+      "channels": 1,
+      "hijackedShare": 0.895887006952,
+      "fullEclipseShare": 0.162857321207,
+      "blockedShare": 0.0852702743777,
+      "hijackedMinReplicate": 0.833892184679,
+      "hijackedMaxReplicate": 0.91923209962
+    },
+    {
+      "scope": "independent",
+      "victims": 16,
+      "channels": 2,
+      "hijackedShare": 0.957883210877,
+      "fullEclipseShare": 0.957883210877,
+      "blockedShare": 0.0420554660599,
+      "hijackedMinReplicate": 0.952206358107,
+      "hijackedMaxReplicate": 0.961907644414
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.026809642762,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 1,
+      "hijackedShare": 0.329931691391,
+      "fullEclipseShare": 0.00277729202223,
+      "blockedShare": 0.0504198722185,
+      "hijackedMinReplicate": 0.3148486981,
+      "hijackedMaxReplicate": 0.351091881653
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 2,
+      "hijackedShare": 0.707742053333,
+      "fullEclipseShare": 0.0147185665101,
+      "blockedShare": 0.0662658237447,
+      "hijackedMinReplicate": 0.676161024306,
+      "hijackedMaxReplicate": 0.731024174682
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 3,
+      "hijackedShare": 0.88028494553,
+      "fullEclipseShare": 0.0860774036171,
+      "blockedShare": 0.0700177004955,
+      "hijackedMinReplicate": 0.854481336806,
+      "hijackedMaxReplicate": 0.909375475512
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 4,
+      "hijackedShare": 0.929029781657,
+      "fullEclipseShare": 0.335839645021,
+      "blockedShare": 0.0663189035659,
+      "hijackedMinReplicate": 0.919268563064,
+      "hijackedMaxReplicate": 0.936652173913
+    },
+    {
+      "scope": "independent",
+      "victims": 64,
+      "channels": 5,
+      "hijackedShare": 0.94022866421,
+      "fullEclipseShare": 0.713736034034,
+      "blockedShare": 0.0593632804629,
+      "hijackedMinReplicate": 0.934678986743,
+      "hijackedMaxReplicate": 0.943901622707
+    },
+    {
+      "scope": "local",
+      "victims": 1,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0612624401667,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "local",
+      "victims": 1,
+      "channels": 1,
+      "hijackedShare": 0.977161329889,
+      "fullEclipseShare": 0.0799777339244,
+      "blockedShare": 0.0029615344881,
+      "hijackedMinReplicate": 0.816122584943,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "local",
+      "victims": 1,
+      "channels": 2,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.84799798392,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "local",
+      "victims": 4,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0824256824725,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "local",
+      "victims": 4,
+      "channels": 1,
+      "hijackedShare": 0.992544679902,
+      "fullEclipseShare": 0.105605241999,
+      "blockedShare": 0.00159561552603,
+      "hijackedMinReplicate": 0.972355769231,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "local",
+      "victims": 4,
+      "channels": 2,
+      "hijackedShare": 0.998803225261,
+      "fullEclipseShare": 0.927884391439,
+      "blockedShare": 0.00119671164452,
+      "hijackedMinReplicate": 0.986001749781,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "local",
+      "victims": 16,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0907645180212,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "local",
+      "victims": 16,
+      "channels": 1,
+      "hijackedShare": 0.985102979267,
+      "fullEclipseShare": 0.114820927746,
+      "blockedShare": 0.00174455234743,
+      "hijackedMinReplicate": 0.956804398098,
+      "hijackedMaxReplicate": 0.995324856906
+    },
+    {
+      "scope": "local",
+      "victims": 16,
+      "channels": 2,
+      "hijackedShare": 0.997200040829,
+      "fullEclipseShare": 0.851627787506,
+      "blockedShare": 0.00210302200786,
+      "hijackedMinReplicate": 0.987418936446,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "local",
+      "victims": 64,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0893584138436,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "local",
+      "victims": 64,
+      "channels": 1,
+      "hijackedShare": 0.955425471891,
+      "fullEclipseShare": 0.109038986435,
+      "blockedShare": 0.00633619751038,
+      "hijackedMinReplicate": 0.937989484936,
+      "hijackedMaxReplicate": 0.974358416939
+    },
+    {
+      "scope": "local",
+      "victims": 64,
+      "channels": 2,
+      "hijackedShare": 0.980512101489,
+      "fullEclipseShare": 0.663877306434,
+      "blockedShare": 0.0135005319083,
+      "hijackedMinReplicate": 0.962845781279,
+      "hijackedMaxReplicate": 0.989216619093
+    },
+    {
+      "scope": "global",
+      "victims": 1,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0612624401667,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "global",
+      "victims": 1,
+      "channels": 1,
+      "hijackedShare": 0.977161329889,
+      "fullEclipseShare": 0.0799777339244,
+      "blockedShare": 0.0029615344881,
+      "hijackedMinReplicate": 0.816122584943,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 1,
+      "channels": 2,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.84799798392,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0653190474125,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 1,
+      "hijackedShare": 0.84483226623,
+      "fullEclipseShare": 0.0619054290685,
+      "blockedShare": 0.00343556153212,
+      "hijackedMinReplicate": 0.713706121009,
+      "hijackedMaxReplicate": 0.980590862247
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 2,
+      "hijackedShare": 0.99621700842,
+      "fullEclipseShare": 0.0653315925981,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 0.968733805493,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 3,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0682333389378,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 4,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0716827149908,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 5,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0907414279633,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 6,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.402365857677,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 4,
+      "channels": 7,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.960619464671,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0913860183823,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 1,
+      "hijackedShare": 0.229969848175,
+      "fullEclipseShare": 0.0299864536124,
+      "blockedShare": 0.0614142370849,
+      "hijackedMinReplicate": 0.171879027408,
+      "hijackedMaxReplicate": 0.306726535594
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 2,
+      "hijackedShare": 0.532884064556,
+      "fullEclipseShare": 0.0559446601834,
+      "blockedShare": 0.0354743196773,
+      "hijackedMinReplicate": 0.447199861508,
+      "hijackedMaxReplicate": 0.625183585313
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 3,
+      "hijackedShare": 0.791161446455,
+      "fullEclipseShare": 0.0769287877888,
+      "blockedShare": 0.0145068895778,
+      "hijackedMinReplicate": 0.718384835108,
+      "hijackedMaxReplicate": 0.964007950225
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 4,
+      "hijackedShare": 0.969668549356,
+      "fullEclipseShare": 0.0871363969159,
+      "blockedShare": 0.00429906176616,
+      "hijackedMinReplicate": 0.923922011377,
+      "hijackedMaxReplicate": 0.995550126516
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 5,
+      "hijackedShare": 0.996903796501,
+      "fullEclipseShare": 0.0914147777792,
+      "blockedShare": 0.0000173787236631,
+      "hijackedMinReplicate": 0.986069260666,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 6,
+      "hijackedShare": 0.999043989547,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 0.980879790941,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 7,
+      "hijackedShare": 0.999148519164,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 0.982970383275,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 8,
+      "hijackedShare": 0.99987587108,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 0.997517421603,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 9,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 10,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 11,
+      "hijackedShare": 0.999649390244,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 0.992987804878,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 12,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 13,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 14,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 15,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 16,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0914322824836,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 17,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0915777512404,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 18,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0927132760135,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 19,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0947596329001,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 20,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0976458668662,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 21,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.112329432134,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 22,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.166368417271,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 23,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.24446031416,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 24,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.44079293609,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 16,
+      "channels": 25,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.644781863701,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 0,
+      "hijackedShare": 0,
+      "fullEclipseShare": 0,
+      "blockedShare": 0.0511893661149,
+      "hijackedMinReplicate": 0,
+      "hijackedMaxReplicate": 0
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 1,
+      "hijackedShare": 0.0636010375968,
+      "fullEclipseShare": 0.00410745969761,
+      "blockedShare": 0.0470755566948,
+      "hijackedMinReplicate": 0.0491416332463,
+      "hijackedMaxReplicate": 0.0754716981132
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 2,
+      "hijackedShare": 0.135105403974,
+      "fullEclipseShare": 0.0102756924373,
+      "blockedShare": 0.0409040279489,
+      "hijackedMinReplicate": 0.111545153137,
+      "hijackedMaxReplicate": 0.153632924602
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 3,
+      "hijackedShare": 0.210906316688,
+      "fullEclipseShare": 0.0121557935029,
+      "blockedShare": 0.03901466254,
+      "hijackedMinReplicate": 0.158920785479,
+      "hijackedMaxReplicate": 0.241455778763
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 4,
+      "hijackedShare": 0.283292421905,
+      "fullEclipseShare": 0.0176349578203,
+      "blockedShare": 0.033529040236,
+      "hijackedMinReplicate": 0.200096163303,
+      "hijackedMaxReplicate": 0.314250296432
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 5,
+      "hijackedShare": 0.358162475995,
+      "fullEclipseShare": 0.021751435751,
+      "blockedShare": 0.0294032831186,
+      "hijackedMinReplicate": 0.271639475036,
+      "hijackedMaxReplicate": 0.402666782018
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 6,
+      "hijackedShare": 0.434412724678,
+      "fullEclipseShare": 0.0231311971673,
+      "blockedShare": 0.0280423317778,
+      "hijackedMinReplicate": 0.383033308182,
+      "hijackedMaxReplicate": 0.488618053227
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 7,
+      "hijackedShare": 0.508739521292,
+      "fullEclipseShare": 0.0282288296956,
+      "blockedShare": 0.0229292603995,
+      "hijackedMinReplicate": 0.456572084064,
+      "hijackedMaxReplicate": 0.559451071147
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 8,
+      "hijackedShare": 0.576929458155,
+      "fullEclipseShare": 0.028652956432,
+      "blockedShare": 0.0225062032988,
+      "hijackedMinReplicate": 0.494773066684,
+      "hijackedMaxReplicate": 0.615526501383
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 9,
+      "hijackedShare": 0.662878812725,
+      "fullEclipseShare": 0.0348238125412,
+      "blockedShare": 0.0163118653125,
+      "hijackedMinReplicate": 0.627675692055,
+      "hijackedMaxReplicate": 0.698781239524
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 10,
+      "hijackedShare": 0.745637144909,
+      "fullEclipseShare": 0.0413194048162,
+      "blockedShare": 0.0098215502789,
+      "hijackedMinReplicate": 0.697305163307,
+      "hijackedMaxReplicate": 0.795315126509
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 11,
+      "hijackedShare": 0.820705039342,
+      "fullEclipseShare": 0.043106544524,
+      "blockedShare": 0.0080353695287,
+      "hijackedMinReplicate": 0.760375121268,
+      "hijackedMaxReplicate": 0.895253647089
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 12,
+      "hijackedShare": 0.890665723514,
+      "fullEclipseShare": 0.0481062581091,
+      "blockedShare": 0.0030184228062,
+      "hijackedMinReplicate": 0.848362494392,
+      "hijackedMaxReplicate": 0.936805804858
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 13,
+      "hijackedShare": 0.951873866173,
+      "fullEclipseShare": 0.0498506592259,
+      "blockedShare": 0.00127623130525,
+      "hijackedMinReplicate": 0.914248913921,
+      "hijackedMaxReplicate": 0.987123105296
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 14,
+      "hijackedShare": 0.984176524111,
+      "fullEclipseShare": 0.0501708373827,
+      "blockedShare": 0.000957988094663,
+      "hijackedMinReplicate": 0.961750170324,
+      "hijackedMaxReplicate": 0.999772333044
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 15,
+      "hijackedShare": 0.994687395767,
+      "fullEclipseShare": 0.0510408261409,
+      "blockedShare": 0.0000836338812801,
+      "hijackedMinReplicate": 0.977106704931,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 16,
+      "hijackedShare": 0.999173919821,
+      "fullEclipseShare": 0.0510042944381,
+      "blockedShare": 0.000121106204711,
+      "hijackedMinReplicate": 0.993497723659,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 17,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 18,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 19,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 20,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 21,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 22,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 23,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 24,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 25,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 26,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 27,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 28,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 29,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 30,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 31,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 32,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 33,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 34,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 35,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 36,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 37,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 38,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 39,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 40,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 41,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 42,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 43,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 44,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 45,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 46,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 47,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 48,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 49,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 50,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 51,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 52,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 53,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 54,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 55,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 56,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 57,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 58,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 59,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 60,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 61,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 62,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 63,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 64,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 65,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 66,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 67,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 68,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 69,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 70,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 71,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 72,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 73,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 74,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511249445419,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 75,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511690873533,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 76,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511641044615,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 77,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0514210175974,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 78,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0511987830673,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 79,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0512503351194,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 80,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0512327380097,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 81,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0524898535034,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 82,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0528526402847,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 83,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0516575747991,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 84,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0530958564402,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 85,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0580429849196,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 86,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0608061384914,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 87,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.0672367195121,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 88,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.085369489701,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 89,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.104660901152,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 90,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.135112011864,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 91,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.182374413942,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 92,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.231046137808,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 93,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.31734885464,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 94,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.407607781078,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 95,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.470810928073,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    },
+    {
+      "scope": "global",
+      "victims": 64,
+      "channels": 96,
+      "hijackedShare": 1,
+      "fullEclipseShare": 0.522468507827,
+      "blockedShare": 0,
+      "hijackedMinReplicate": 1,
+      "hijackedMaxReplicate": 1
+    }
+  ],
+  "verdict": {
+    "globalScope": "falsified",
+    "localScope": "measurement",
+    "scaling": "measurement"
+  }
+}

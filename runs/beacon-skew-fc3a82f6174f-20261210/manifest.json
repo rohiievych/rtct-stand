@@ -1,0 +1,45 @@
+{
+  "runId": "beacon-skew-fc3a82f6174f-20261210",
+  "slug": "beacon-skew",
+  "title": "Розкид отримання імпульсу маяка: хибні відхилення чесних ідентичностей і коефіцієнт переваги супротивника",
+  "result": "Результат 1",
+  "prediction": "Режим (ii) Δ = Δ_min + t_skew дає частку хибних відхилень чесних p_fp ≤ ε_max і η = (Δ_min + 2·t_skew)·r/t₁ для обох σ; режим (i) Δ = Δ_min дає p_fp > ε_max за t_skew > 0. Спростування: у режимі (ii) p_fp > ε_max (нижня межа 99-відсоткового інтервалу Клоппера — Пірсона вища за ε_max) або η вище за формулу.",
+  "codeHash": "fc3a82f6174f",
+  "dirty": false,
+  "seed": 20261210,
+  "node": "v22.23.5",
+  "params": {
+    "tSkew": [
+      0,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "sigma": [
+      0,
+      1
+    ],
+    "modes": [
+      "(i) Δ = Δ_min",
+      "(ii) Δ = Δ_min + t_skew"
+    ],
+    "honest": 1000,
+    "horizon": "30 діб після розігріву t_mat",
+    "etaPulses": {
+      "sigma0": 2000,
+      "sigma1": 200
+    },
+    "etaDevices": {
+      "sigma0": 1,
+      "sigma1": 10
+    },
+    "sigma1Migration": true,
+    "r": 1,
+    "ciLevel": 0.99,
+    "receipt": "u, v ~ U[0, t_skew] незалежно для доказувача і верифікатора; супротивник отримує імпульс першим"
+  },
+  "startedAt": "2026-12-15T14:24:17.044Z",
+  "wallSeconds": 4.680339902,
+  "outputSha256": "85dcd1fc4437d648c2d8d8e4bcac6f46270d7cf9494bd4e2ee8326d4be5cd55a"
+}

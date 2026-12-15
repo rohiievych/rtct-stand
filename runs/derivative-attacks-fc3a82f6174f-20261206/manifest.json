@@ -1,0 +1,40 @@
+{
+  "runId": "derivative-attacks-fc3a82f6174f-20261206",
+  "slug": "derivative-attacks",
+  "title": "Порівняння з відомими методами захисту на похідній атаці (затемнення вузла)",
+  "result": "Результат 1",
+  "prediction": "Без повторних перевірок (відкрите членство, разове доведення роботи) супротивник утримує всі ідентичності за нульової потужності; з повторними перевірками утримання потребує каналів, а за нестачі каналів ідентичності вилучаються; подієвий потік зменшує частку перехоплених запитів жертви порівняно з резидентним потоком тієї самої вартості для чесної сторони.",
+  "codeHash": "fc3a82f6174f",
+  "dirty": false,
+  "seed": 20261206,
+  "node": "v22.23.5",
+  "params": {
+    "honest": 1000,
+    "sybils": 1000,
+    "eclipseSybils": 16,
+    "bucket": 8,
+    "channels": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "methods": [
+      "none",
+      "pow-entry",
+      "periodic",
+      "rtct-resident",
+      "rtct-resident-eq",
+      "rtct"
+    ],
+    "useIntervalSeconds": 600,
+    "lookupIntervalSeconds": 60,
+    "tRegenHours": 24,
+    "horizonHours": 24
+  },
+  "startedAt": "2026-12-15T14:34:15.773Z",
+  "wallSeconds": 11.605372995,
+  "outputSha256": "d564a6363e4da9c0f2981af2e30feb97fcc38ea3e5c05c78eace4492d758fc35"
+}

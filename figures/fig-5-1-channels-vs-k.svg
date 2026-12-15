@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="176.83739248066314" y1="16" x2="176.83739248066314" y2="344" stroke="#e3e3e3"/>
+<text x="176.83739248066314" y="362" text-anchor="middle">500</text>
+<line x1="262.41869624033154" y1="16" x2="262.41869624033154" y2="344" stroke="#e3e3e3"/>
+<text x="262.41869624033154" y="362" text-anchor="middle">1000</text>
+<line x1="348" y1="16" x2="348" y2="344" stroke="#e3e3e3"/>
+<text x="348" y="362" text-anchor="middle">2000</text>
+<line x1="461.1323298369951" y1="16" x2="461.1323298369951" y2="344" stroke="#e3e3e3"/>
+<text x="461.1323298369951" y="362" text-anchor="middle">5000</text>
+<line x1="546.7136335966635" y1="16" x2="546.7136335966635" y2="344" stroke="#e3e3e3"/>
+<text x="546.7136335966635" y="362" text-anchor="middle">10000</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">0,1</text>
+<line x1="74" y1="234.66666666666669" x2="622" y2="234.66666666666669" stroke="#e3e3e3"/>
+<text x="68" y="238.66666666666669" text-anchor="end">1</text>
+<line x1="74" y1="125.33333333333334" x2="622" y2="125.33333333333334" stroke="#e3e3e3"/>
+<text x="68" y="129.33333333333334" text-anchor="end">10</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">100</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">кількість ідентичностей k</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">мінімальна кількість каналів M</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M91.26,201.75 L176.84,201.75 L262.42,182.50 L348.00,168.84 L433.58,149.59 L519.16,120.81 L604.74,92.42" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="91.25608872099471" cy="201.75405380740472" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="176.83739248066314" cy="201.75405380740472" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="262.41869624033154" cy="182.5014094839836" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="348" cy="168.84144094814278" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="433.58130375966846" cy="149.58879662472162" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="519.1626075193369" cy="120.80773308936739" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="604.7439112790053" cy="92.42072047407137" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,201.75 L176.84,201.75 L262.42,201.75 L348.00,182.50 L433.58,149.59 L519.16,125.33 L604.74,94.86" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<circle cx="91.25608872099471" cy="201.75405380740472" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="176.83739248066314" cy="201.75405380740472" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="262.41869624033154" cy="201.75405380740472" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="348" cy="182.5014094839836" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="433.58130375966846" cy="149.58879662472162" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="519.1626075193369" cy="125.33333333333334" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="604.7439112790053" cy="94.85627296249072" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,182.50 L176.84,168.84 L262.42,158.25 L348.00,142.27 L433.58,125.33 L519.16,109.36 L604.74,83.76" fill="none" stroke="rgb(153,153,153)" stroke-width="1.4" clip-path="url(#plot)"/>
+<path d="M91.25608872099471,178.6614094839836 L94.77608872099471,185.0614094839836 L87.73608872099472,185.0614094839836 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M176.83739248066314,165.00144094814277 L180.35739248066315,171.40144094814278 L173.31739248066313,171.40144094814278 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M262.41869624033154,154.40594619259528 L265.9386962403315,160.8059461925953 L258.89869624033156,160.8059461925953 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M348,138.42928095844124 L351.52,144.82928095844125 L344.48,144.82928095844125 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M433.58130375966846,121.49333333333334 L437.10130375966844,127.89333333333335 L430.0613037596685,127.89333333333335 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M519.1626075193369,105.5166680991793 L522.6826075193369,111.9166680991793 L515.6426075193369,111.9166680991793 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M604.7439112790053,79.92357090619774 L608.2639112790052,86.32357090619774 L601.2239112790053,86.32357090619774 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,234.67 L176.84,234.67 L262.42,201.75 L348.00,182.50 L433.58,158.25 L519.16,125.33 L604.74,94.86" fill="none" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M91.25608872099471,230.82666666666668 L94.77608872099471,237.2266666666667 L87.73608872099472,237.2266666666667 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M176.83739248066314,230.82666666666668 L180.35739248066315,237.2266666666667 L173.31739248066313,237.2266666666667 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M262.41869624033154,197.9140538074047 L265.9386962403315,204.31405380740472 L258.89869624033156,204.31405380740472 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M348,178.6614094839836 L351.52,185.0614094839836 L344.48,185.0614094839836 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M433.58130375966846,154.40594619259528 L437.10130375966844,160.8059461925953 L430.0613037596685,160.8059461925953 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M519.1626075193369,121.49333333333334 L522.6826075193369,127.89333333333335 L515.6426075193369,127.89333333333335 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M604.7439112790053,91.01627296249072 L608.2639112790052,97.41627296249072 L601.2239112790053,97.41627296249072 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,293.24 L176.84,260.32 L262.42,227.41 L348.00,194.50 L433.58,161.59 L519.16,128.67 L604.74,95.76" fill="none" stroke="rgb(128,128,128)" stroke-width="1" clip-path="url(#plot)"/>
+<rect x="82" y="24" width="235.39999999999998" height="96" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="88" y1="36" x2="114" y2="36" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="101" cy="36" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="40">випадковий, σ = 0</text>
+<line x1="88" y1="54" x2="114" y2="54" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<circle cx="101" cy="54" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="58">періодичний рознесений, σ = 0</text>
+<line x1="88" y1="72" x2="114" y2="72" stroke="rgb(153,153,153)" stroke-width="1.4"/>
+<path d="M101,68.16 L104.52,74.56 L97.48,74.56 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="120" y="76">випадковий, σ = 1</text>
+<line x1="88" y1="90" x2="114" y2="90" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<path d="M101,86.16 L104.52,92.56 L97.48,92.56 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="120" y="94">періодичний рознесений, σ = 1</text>
+<line x1="88" y1="108" x2="114" y2="108" stroke="rgb(128,128,128)" stroke-width="1"/>
+<text x="120" y="112">середнє навантаження k·a<tspan dy="0.3em" font-size="75%">h</tspan><tspan dy="-0.3em">​</tspan></text>
+</svg>

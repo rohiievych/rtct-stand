@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="134.88888888888889" y1="16" x2="134.88888888888889" y2="344" stroke="#e3e3e3"/>
+<text x="134.88888888888889" y="362" text-anchor="middle">2</text>
+<line x1="256.66666666666663" y1="16" x2="256.66666666666663" y2="344" stroke="#e3e3e3"/>
+<text x="256.66666666666663" y="362" text-anchor="middle">4</text>
+<line x1="378.44444444444446" y1="16" x2="378.44444444444446" y2="344" stroke="#e3e3e3"/>
+<text x="378.44444444444446" y="362" text-anchor="middle">6</text>
+<line x1="500.22222222222223" y1="16" x2="500.22222222222223" y2="344" stroke="#e3e3e3"/>
+<text x="500.22222222222223" y="362" text-anchor="middle">8</text>
+<line x1="622" y1="16" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="622" y="362" text-anchor="middle">10</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">1</text>
+<line x1="74" y1="234.66666666666669" x2="622" y2="234.66666666666669" stroke="#e3e3e3"/>
+<text x="68" y="238.66666666666669" text-anchor="end">10</text>
+<line x1="74" y1="125.33333333333334" x2="622" y2="125.33333333333334" stroke="#e3e3e3"/>
+<text x="68" y="129.33333333333334" text-anchor="end">100</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">1000</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">коефіцієнт оптової знижки γ</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">вартість, USD на добу</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M74.00,73.53 L134.89,106.10 L317.56,148.62 L622.00,179.92" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="74" cy="73.52710755956241" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="134.88888888888889" cy="106.10378737456892" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="317.55555555555554" cy="148.61812472076144" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="622" cy="179.91932084428265" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,73.87 L134.89,106.78 L317.56,150.29 L622.00,183.20" fill="none" stroke="rgb(128,128,128)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="70.8" y="70.66543421644381" width="6.4" height="6.4" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<rect x="131.6888888888889" y="103.57804707570575" width="6.4" height="6.4" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<rect x="314.35555555555555" y="147.0861546905152" width="6.4" height="6.4" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<rect x="618.8" y="179.99876754977717" width="6.4" height="6.4" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,308.46 L134.89,308.46 L317.56,308.46 L622.00,308.46" fill="none" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="2,2" clip-path="url(#plot)"/>
+<path d="M74,304.61677844485985 L77.52,311.0167784448598 L70.48,311.0167784448598 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M134.88888888888889,304.61677844485985 L138.4088888888889,311.0167784448598 L131.36888888888888,311.0167784448598 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M317.55555555555554,304.61677844485985 L321.0755555555555,311.0167784448598 L314.03555555555556,311.0167784448598 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M622,304.61677844485985 L625.52,311.0167784448598 L618.48,311.0167784448598 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="477.6" y="24" width="136.39999999999998" height="60" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="483.6" y1="36" x2="509.6" y2="36" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="496.6" cy="36" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="515.6" y="40">разом</text>
+<line x1="483.6" y1="54" x2="509.6" y2="54" stroke="rgb(128,128,128)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<rect x="493.40000000000003" y="50.8" width="6.4" height="6.4" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<text x="515.6" y="58">оренда каналів</text>
+<line x1="483.6" y1="72" x2="509.6" y2="72" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="2,2"/>
+<path d="M496.6,68.16 L500.12,74.56 L493.08000000000004,74.56 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<text x="515.6" y="76">енергія</text>
+</svg>

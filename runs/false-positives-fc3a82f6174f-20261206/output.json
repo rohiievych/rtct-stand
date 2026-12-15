@@ -1,0 +1,157 @@
+{
+  "latencyScale": 0.286215612028,
+  "bySigma": [
+    {
+      "sigma": 0,
+      "window": 21.1303902314,
+      "epsMax": 0.0104511792856,
+      "windows": [
+        {
+          "multiplier": 0.6,
+          "window": 12.6782341389,
+          "measured": 0.057368,
+          "boundDeterministicLatency": 0.0784032882373
+        },
+        {
+          "multiplier": 0.8,
+          "window": 16.9043121852,
+          "measured": 0.020903,
+          "boundDeterministicLatency": 0.0286252829148
+        },
+        {
+          "multiplier": 1,
+          "window": 21.1303902314,
+          "measured": 0.007662,
+          "boundDeterministicLatency": 0.0104511792856
+        },
+        {
+          "multiplier": 1.2,
+          "window": 25.3564682777,
+          "measured": 0.0027345,
+          "boundDeterministicLatency": 0.00381575786641
+        },
+        {
+          "multiplier": 1.4,
+          "window": 29.582546324,
+          "measured": 0.001011,
+          "boundDeterministicLatency": 0.00139314499323
+        }
+      ],
+      "localWithDrift": 0.0076655,
+      "shared": [
+        {
+          "theta": 0,
+          "measured": 0.007662
+        },
+        {
+          "theta": 0.5,
+          "measured": 0.0076615
+        },
+        {
+          "theta": 1,
+          "measured": 0.007727
+        },
+        {
+          "theta": 1.5,
+          "measured": 0.0078145
+        },
+        {
+          "theta": 2,
+          "measured": 0.007976
+        },
+        {
+          "theta": 3,
+          "measured": 0.0083355
+        },
+        {
+          "theta": 4,
+          "measured": 0.0089255
+        },
+        {
+          "theta": 6,
+          "measured": 0.0106335
+        },
+        {
+          "theta": 8,
+          "measured": 0.013299
+        }
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "window": 13.6623471157,
+      "epsMax": 0.0104511792856,
+      "windows": [
+        {
+          "multiplier": 0.6,
+          "window": 8.19740826943,
+          "measured": 0.0769295,
+          "boundDeterministicLatency": null
+        },
+        {
+          "multiplier": 0.8,
+          "window": 10.9298776926,
+          "measured": 0.020921,
+          "boundDeterministicLatency": null
+        },
+        {
+          "multiplier": 1,
+          "window": 13.6623471157,
+          "measured": 0.005713,
+          "boundDeterministicLatency": null
+        },
+        {
+          "multiplier": 1.2,
+          "window": 16.3948165389,
+          "measured": 0.001529,
+          "boundDeterministicLatency": null
+        },
+        {
+          "multiplier": 1.4,
+          "window": 19.127285962,
+          "measured": 0.000427,
+          "boundDeterministicLatency": null
+        }
+      ],
+      "localWithDrift": 0.005716,
+      "shared": [
+        {
+          "theta": 0,
+          "measured": 0.005713
+        },
+        {
+          "theta": 0.5,
+          "measured": 0.005758
+        },
+        {
+          "theta": 1,
+          "measured": 0.0058955
+        },
+        {
+          "theta": 1.5,
+          "measured": 0.0061765
+        },
+        {
+          "theta": 2,
+          "measured": 0.0066065
+        },
+        {
+          "theta": 3,
+          "measured": 0.0078625
+        },
+        {
+          "theta": 4,
+          "measured": 0.0098255
+        },
+        {
+          "theta": 6,
+          "measured": 0.0171775
+        },
+        {
+          "theta": 8,
+          "measured": 0.0337965
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "reference": {
+    "m": 22,
+    "lambdaPerHour": 1,
+    "epsMax": 0.0104511792856,
+    "mBoundary": 22.9901331157
+  },
+  "optimum": {
+    "J": 1.98534815209,
+    "m": 23.09,
+    "lambda": 0.000108971942505,
+    "dMin": 39.9387162214,
+    "g1": -0.0612837785888,
+    "g2": -0.0490270348329,
+    "lambdaPerHour": 0.392298993017,
+    "atResponseTimeBoundary": true
+  },
+  "bestInterior": {
+    "J": 1.94045251696,
+    "m": 22.93,
+    "lambda": 0.000108971942505,
+    "lambdaPerHour": 0.392298993017
+  },
+  "mStat": 26.220167193,
+  "deltaMinAtMStat": 358.55024637,
+  "map": [
+    {
+      "lambdaPerHour": 0.0416666666667,
+      "mMaxFeasible": 23.37,
+      "mBestAtLambda": 23.37,
+      "JBest": 1.50022409962
+    },
+    {
+      "lambdaPerHour": 0.0442698902915,
+      "mMaxFeasible": 23.36,
+      "mBestAtLambda": 23.36,
+      "JBest": 1.51933035257
+    },
+    {
+      "lambdaPerHour": 0.0470357564741,
+      "mMaxFeasible": 23.35,
+      "mBestAtLambda": 23.35,
+      "JBest": 1.5383002931
+    },
+    {
+      "lambdaPerHour": 0.0499744266932,
+      "mMaxFeasible": 23.34,
+      "mBestAtLambda": 23.34,
+      "JBest": 1.55712265795
+    },
+    {
+      "lambdaPerHour": 0.0530966972901,
+      "mMaxFeasible": 23.33,
+      "mBestAtLambda": 23.33,
+      "JBest": 1.57578553442
+    },
+    {
+      "lambdaPerHour": 0.0564140391329,
+      "mMaxFeasible": 23.33,
+      "mBestAtLambda": 23.33,
+      "JBest": 1.59709435499
+    },
+    {
+      "lambdaPerHour": 0.0599386397595,
+      "mMaxFeasible": 23.32,
+      "mBestAtLambda": 23.32,
+      "JBest": 1.61540244715
+    },
+    {
+      "lambdaPerHour": 0.063683448153,
+      "mMaxFeasible": 23.31,
+      "mBestAtLambda": 23.31,
+      "JBest": 1.63351084329
+    },
+    {
+      "lambdaPerHour": 0.0676622223147,
+      "mMaxFeasible": 23.3,
+      "mBestAtLambda": 23.3,
+      "JBest": 1.65140459591
+    },
+    {
+      "lambdaPerHour": 0.07188957981,
+      "mMaxFeasible": 23.29,
+      "mBestAtLambda": 23.29,
+      "JBest": 1.6690678766
+    },
+    {
+      "lambdaPerHour": 0.0763810514709,
+      "mMaxFeasible": 23.29,
+      "mBestAtLambda": 23.29,
+      "JBest": 1.68931434112
+    },
+    {
+      "lambdaPerHour": 0.0811531384552,
+      "mMaxFeasible": 23.28,
+      "mBestAtLambda": 23.28,
+      "JBest": 1.7064673129
+    },
+    {
+      "lambdaPerHour": 0.0862233728693,
+      "mMaxFeasible": 23.27,
+      "mBestAtLambda": 23.27,
+      "JBest": 1.72333630313
+    },
+    {
+      "lambdaPerHour": 0.0916103821796,
+      "mMaxFeasible": 23.26,
+      "mBestAtLambda": 23.26,
+      "JBest": 1.7399013669
+    },
+    {
+      "lambdaPerHour": 0.0973339576476,
+      "mMaxFeasible": 23.25,
+      "mBestAtLambda": 23.25,
+      "JBest": 1.75614136464
+    },
+    {
+      "lambdaPerHour": 0.103415127041,
+      "mMaxFeasible": 23.25,
+      "mBestAtLambda": 23.25,
+      "JBest": 1.77487235315
+    },
+    {
+      "lambdaPerHour": 0.109876231886,
+      "mMaxFeasible": 23.24,
+      "mBestAtLambda": 23.24,
+      "JBest": 1.79039466089
+    },
+    {
+      "lambdaPerHour": 0.116741009549,
+      "mMaxFeasible": 23.23,
+      "mBestAtLambda": 23.23,
+      "JBest": 1.8055203524
+    },
+    {
+      "lambdaPerHour": 0.124034680446,
+      "mMaxFeasible": 23.22,
+      "mBestAtLambda": 23.22,
+      "JBest": 1.82022270667
+    },
+    {
+      "lambdaPerHour": 0.131784040697,
+      "mMaxFeasible": 23.22,
+      "mBestAtLambda": 23.22,
+      "JBest": 1.83731479746
+    },
+    {
+      "lambdaPerHour": 0.140017560571,
+      "mMaxFeasible": 23.21,
+      "mBestAtLambda": 23.21,
+      "JBest": 1.85108392956
+    },
+    {
+      "lambdaPerHour": 0.148765489089,
+      "mMaxFeasible": 23.2,
+      "mBestAtLambda": 23.2,
+      "JBest": 1.86433921767
+    },
+    {
+      "lambdaPerHour": 0.158059965147,
+      "mMaxFeasible": 23.19,
+      "mBestAtLambda": 23.19,
+      "JBest": 1.87704682217
+    },
+    {
+      "lambdaPerHour": 0.167935135597,
+      "mMaxFeasible": 23.19,
+      "mBestAtLambda": 23.19,
+      "JBest": 1.89201162773
+    },
+    {
+      "lambdaPerHour": 0.178427280695,
+      "mMaxFeasible": 23.18,
+      "mBestAtLambda": 23.18,
+      "JBest": 1.90351321284
+    },
+    {
+      "lambdaPerHour": 0.189574947393,
+      "mMaxFeasible": 23.17,
+      "mBestAtLambda": 23.17,
+      "JBest": 1.91435243309
+    },
+    {
+      "lambdaPerHour": 0.201419090954,
+      "mMaxFeasible": 23.16,
+      "mBestAtLambda": 23.16,
+      "JBest": 1.92448637231
+    },
+    {
+      "lambdaPerHour": 0.21400322542,
+      "mMaxFeasible": 23.16,
+      "mBestAtLambda": 23.16,
+      "JBest": 1.93670555146
+    },
+    {
+      "lambdaPerHour": 0.227373583472,
+      "mMaxFeasible": 23.15,
+      "mBestAtLambda": 23.15,
+      "JBest": 1.94528765479
+    },
+    {
+      "lambdaPerHour": 0.241579286292,
+      "mMaxFeasible": 23.14,
+      "mBestAtLambda": 23.14,
+      "JBest": 1.95301897565
+    },
+    {
+      "lambdaPerHour": 0.25667252402,
+      "mMaxFeasible": 23.14,
+      "mBestAtLambda": 23.14,
+      "JBest": 1.96267438728
+    },
+    {
+      "lambdaPerHour": 0.272708747501,
+      "mMaxFeasible": 23.13,
+      "mBestAtLambda": 23.13,
+      "JBest": 1.96853455042
+    },
+    {
+      "lambdaPerHour": 0.289746872001,
+      "mMaxFeasible": 23.12,
+      "mBestAtLambda": 23.12,
+      "JBest": 1.97336986751
+    },
+    {
+      "lambdaPerHour": 0.307849493659,
+      "mMaxFeasible": 23.12,
+      "mBestAtLambda": 23.12,
+      "JBest": 1.97993468138
+    },
+    {
+      "lambdaPerHour": 0.327083119454,
+      "mMaxFeasible": 23.11,
+      "mBestAtLambda": 23.11,
+      "JBest": 1.98251680136
+    },
+    {
+      "lambdaPerHour": 0.347518411546,
+      "mMaxFeasible": 23.1,
+      "mBestAtLambda": 23.1,
+      "JBest": 1.9838657508
+    },
+    {
+      "lambdaPerHour": 0.369230446882,
+      "mMaxFeasible": 23.09,
+      "mBestAtLambda": 23.09,
+      "JBest": 1.98390346234
+    },
+    {
+      "lambdaPerHour": 0.392298993017,
+      "mMaxFeasible": 23.09,
+      "mBestAtLambda": 23.09,
+      "JBest": 1.98534815209
+    },
+    {
+      "lambdaPerHour": 0.416808801176,
+      "mMaxFeasible": 23.08,
+      "mBestAtLambda": 23.08,
+      "JBest": 1.98250404982
+    },
+    {
+      "lambdaPerHour": 0.442849917614,
+      "mMaxFeasible": 23.07,
+      "mBestAtLambda": 23.07,
+      "JBest": 1.97808386939
+    },
+    {
+      "lambdaPerHour": 0.470518014441,
+      "mMaxFeasible": 23.07,
+      "mBestAtLambda": 23.07,
+      "JBest": 1.97477060728
+    },
+    {
+      "lambdaPerHour": 0.499914741107,
+      "mMaxFeasible": 23.06,
+      "mBestAtLambda": 23.06,
+      "JBest": 1.96688726229
+    },
+    {
+      "lambdaPerHour": 0.531148097853,
+      "mMaxFeasible": 23.05,
+      "mBestAtLambda": 23.05,
+      "JBest": 1.95711064293
+    },
+    {
+      "lambdaPerHour": 0.564332832492,
+      "mMaxFeasible": 23.05,
+      "mBestAtLambda": 23.05,
+      "JBest": 1.94808034442
+    },
+    {
+      "lambdaPerHour": 0.599590861975,
+      "mMaxFeasible": 23.04,
+      "mBestAtLambda": 23.04,
+      "JBest": 1.93414426246
+    },
+    {
+      "lambdaPerHour": 0.637051720305,
+      "mMaxFeasible": 23.03,
+      "mBestAtLambda": 23.03,
+      "JBest": 1.91793492444
+    },
+    {
+      "lambdaPerHour": 0.67685303443,
+      "mMaxFeasible": 23.03,
+      "mBestAtLambda": 23.03,
+      "JBest": 1.90203889946
+    },
+    {
+      "lambdaPerHour": 0.719141029864,
+      "mMaxFeasible": 23.02,
+      "mBestAtLambda": 23.02,
+      "JBest": 1.8808359607
+    },
+    {
+      "lambdaPerHour": 0.764071067908,
+      "mMaxFeasible": 23.01,
+      "mBestAtLambda": 23.01,
+      "JBest": 1.8569044953
+    },
+    {
+      "lambdaPerHour": 0.811808216428,
+      "mMaxFeasible": 23.01,
+      "mBestAtLambda": 23.01,
+      "JBest": 1.83276669734
+    },
+    {
+      "lambdaPerHour": 0.862527856296,
+      "mMaxFeasible": 23,
+      "mBestAtLambda": 23,
+      "JBest": 1.80284220875
+    },
+    {
+      "lambdaPerHour": 0.916416325717,
+      "mMaxFeasible": 22.99,
+      "mBestAtLambda": 22.99,
+      "JBest": 1.7696436444
+    },
+    {
+      "lambdaPerHour": 0.973671604819,
+      "mMaxFeasible": 22.99,
+      "mBestAtLambda": 22.99,
+      "JBest": 1.73561541626
+    },
+    {
+      "lambdaPerHour": 1.03450404301,
+      "mMaxFeasible": 22.98,
+      "mBestAtLambda": 22.98,
+      "JBest": 1.69522622113
+    },
+    {
+      "lambdaPerHour": 1.09913713176,
+      "mMaxFeasible": 22.98,
+      "mBestAtLambda": 22.98,
+      "JBest": 1.65352319717
+    },
+    {
+      "lambdaPerHour": 1.16780832572,
+      "mMaxFeasible": 22.97,
+      "mBestAtLambda": 22.97,
+      "JBest": 1.60501497588
+    },
+    {
+      "lambdaPerHour": 1.24076991507,
+      "mMaxFeasible": 22.96,
+      "mBestAtLambda": 22.96,
+      "JBest": 1.55207204035
+    },
+    {
+      "lambdaPerHour": 1.31828995241,
+      "mMaxFeasible": 22.96,
+      "mBestAtLambda": 22.96,
+      "JBest": 1.4969715684
+    },
+    {
+      "lambdaPerHour": 1.40065323757,
+      "mMaxFeasible": 22.95,
+      "mBestAtLambda": 22.95,
+      "JBest": 1.43429010225
+    },
+    {
+      "lambdaPerHour": 1.48816236392,
+      "mMaxFeasible": 22.94,
+      "mBestAtLambda": 22.94,
+      "JBest": 1.36628968454
+    },
+    {
+      "lambdaPerHour": 1.58113883008,
+      "mMaxFeasible": 22.94,
+      "mBestAtLambda": 22.94,
+      "JBest": 1.29512044796
+    },
+    {
+      "lambdaPerHour": 1.67992422104,
+      "mMaxFeasible": 22.93,
+      "mBestAtLambda": 22.93,
+      "JBest": 1.21544041779
+    },
+    {
+      "lambdaPerHour": 1.78488146312,
+      "mMaxFeasible": 22.93,
+      "mBestAtLambda": 22.93,
+      "JBest": 1.13180647827
+    },
+    {
+      "lambdaPerHour": 1.89639615734,
+      "mMaxFeasible": 22.92,
+      "mBestAtLambda": 22.92,
+      "JBest": 1.03894192219
+    },
+    {
+      "lambdaPerHour": 2.01487799603,
+      "mMaxFeasible": 22.91,
+      "mBestAtLambda": 22.91,
+      "JBest": 0.93887680045
+    },
+    {
+      "lambdaPerHour": 2.14076226804,
+      "mMaxFeasible": 22.91,
+      "mBestAtLambda": 22.91,
+      "JBest": 0.833490172826
+    },
+    {
+      "lambdaPerHour": 2.27451145791,
+      "mMaxFeasible": 22.9,
+      "mBestAtLambda": 22.9,
+      "JBest": 0.717614918465
+    },
+    {
+      "lambdaPerHour": 2.416616945,
+      "mMaxFeasible": 22.89,
+      "mBestAtLambda": 22.89,
+      "JBest": 0.593105312731
+    },
+    {
+      "lambdaPerHour": 2.56760080876,
+      "mMaxFeasible": 22.89,
+      "mBestAtLambda": 22.89,
+      "JBest": 0.461635565446
+    },
+    {
+      "lambdaPerHour": 2.72801774679,
+      "mMaxFeasible": 22.88,
+      "mBestAtLambda": 22.88,
+      "JBest": 0.318168482526
+    },
+    {
+      "lambdaPerHour": 2.89845711272,
+      "mMaxFeasible": 22.88,
+      "mBestAtLambda": 22.88,
+      "JBest": 0.166469486105
+    },
+    {
+      "lambdaPerHour": 3.07954508147,
+      "mMaxFeasible": 22.87,
+      "mBestAtLambda": 22.87,
+      "JBest": 0.00160467172135
+    },
+    {
+      "lambdaPerHour": 3.27194694971,
+      "mMaxFeasible": 22.87,
+      "mBestAtLambda": 22.87,
+      "JBest": -0.172926954765
+    },
+    {
+      "lambdaPerHour": 3.47636958007,
+      "mMaxFeasible": 22.86,
+      "mBestAtLambda": 22.86,
+      "JBest": -0.361943442822
+    },
+    {
+      "lambdaPerHour": 3.69356399814,
+      "mMaxFeasible": 22.85,
+      "mBestAtLambda": 22.85,
+      "JBest": -0.564149639133
+    },
+    {
+      "lambdaPerHour": 3.92432815157,
+      "mMaxFeasible": 22.85,
+      "mBestAtLambda": 22.85,
+      "JBest": -0.778521797315
+    },
+    {
+      "lambdaPerHour": 4.16950984171,
+      "mMaxFeasible": 22.84,
+      "mBestAtLambda": 22.84,
+      "JBest": -1.00968499144
+    },
+    {
+      "lambdaPerHour": 4.43000983828,
+      "mMaxFeasible": 22.84,
+      "mBestAtLambda": 22.84,
+      "JBest": -1.25495351356
+    },
+    {
+      "lambdaPerHour": 4.70678518874,
+      "mMaxFeasible": 22.83,
+      "mBestAtLambda": 22.83,
+      "JBest": -1.51879953261
+    },
+    {
+      "lambdaPerHour": 5.00085273434,
+      "mMaxFeasible": 22.82,
+      "mBestAtLambda": 22.82,
+      "JBest": -1.80049453312
+    },
+    {
+      "lambdaPerHour": 5.31329284591,
+      "mMaxFeasible": 22.82,
+      "mBestAtLambda": 22.82,
+      "JBest": -2.09967259744
+    },
+    {
+      "lambdaPerHour": 5.645253393,
+      "mMaxFeasible": 22.81,
+      "mBestAtLambda": 22.81,
+      "JBest": -2.42055183142
+    },
+    {
+      "lambdaPerHour": 5.99795396102,
+      "mMaxFeasible": 22.81,
+      "mBestAtLambda": 22.81,
+      "JBest": -2.76153511614
+    },
+    {
+      "lambdaPerHour": 6.37269033186,
+      "mMaxFeasible": 22.8,
+      "mBestAtLambda": 22.8,
+      "JBest": -3.12663950839
+    },
+    {
+      "lambdaPerHour": 6.77083924447,
+      "mMaxFeasible": 22.8,
+      "mBestAtLambda": 22.8,
+      "JBest": -3.51480487293
+    },
+    {
+      "lambdaPerHour": 7.19386345281,
+      "mMaxFeasible": 22.79,
+      "mBestAtLambda": 22.79,
+      "JBest": -3.92982358435
+    },
+    {
+      "lambdaPerHour": 7.64331709987,
+      "mMaxFeasible": 22.79,
+      "mBestAtLambda": 22.79,
+      "JBest": -4.37123916194
+    },
+    {
+      "lambdaPerHour": 8.12085142738,
+      "mMaxFeasible": 22.78,
+      "mBestAtLambda": 22.78,
+      "JBest": -4.84259297641
+    },
+    {
+      "lambdaPerHour": 8.62822084232,
+      "mMaxFeasible": 22.77,
+      "mBestAtLambda": 22.77,
+      "JBest": -5.34471422939
+    },
+    {
+      "lambdaPerHour": 9.16728936241,
+      "mMaxFeasible": 22.77,
+      "mBestAtLambda": 22.77,
+      "JBest": -5.8790425163
+    },
+    {
+      "lambdaPerHour": 9.74003746425,
+      "mMaxFeasible": 22.76,
+      "mBestAtLambda": 22.76,
+      "JBest": -6.4487034408
+    },
+    {
+      "lambdaPerHour": 10.3485693595,
+      "mMaxFeasible": 22.76,
+      "mBestAtLambda": 22.76,
+      "JBest": -7.0550795093
+    },
+    {
+      "lambdaPerHour": 10.9951207252,
+      "mMaxFeasible": 22.75,
+      "mBestAtLambda": 22.75,
+      "JBest": -7.70096768789
+    },
+    {
+      "lambdaPerHour": 11.6820669179,
+      "mMaxFeasible": 22.75,
+      "mBestAtLambda": 22.67,
+      "JBest": -8.3879142904
+    },
+    {
+      "lambdaPerHour": 12.4119317,
+      "mMaxFeasible": 22.74,
+      "mBestAtLambda": 22.58,
+      "JBest": -9.11777763784
+    },
+    {
+      "lambdaPerHour": 13.1873965119,
+      "mMaxFeasible": 22.74,
+      "mBestAtLambda": 22.49,
+      "JBest": -9.8932423811
+    },
+    {
+      "lambdaPerHour": 14.0113103235,
+      "mMaxFeasible": 22.73,
+      "mBestAtLambda": 22.4,
+      "JBest": -10.7171574876
+    },
+    {
+      "lambdaPerHour": 14.8867001007,
+      "mMaxFeasible": 22.73,
+      "mBestAtLambda": 22.32,
+      "JBest": -11.5925472568
+    },
+    {
+      "lambdaPerHour": 15.8167819262,
+      "mMaxFeasible": 22.72,
+      "mBestAtLambda": 22.23,
+      "JBest": -12.5226277923
+    },
+    {
+      "lambdaPerHour": 16.8049728153,
+      "mMaxFeasible": 22.71,
+      "mBestAtLambda": 22.14,
+      "JBest": -13.510818757
+    },
+    {
+      "lambdaPerHour": 17.8549032693,
+      "mMaxFeasible": 22.71,
+      "mBestAtLambda": 22.05,
+      "JBest": -14.5607506499
+    },
+    {
+      "lambdaPerHour": 18.9704306135,
+      "mMaxFeasible": 22.7,
+      "mBestAtLambda": 21.97,
+      "JBest": -15.6762775685
+    },
+    {
+      "lambdaPerHour": 20.155653169,
+      "mMaxFeasible": 22.7,
+      "mBestAtLambda": 21.88,
+      "JBest": -16.8614989785
+    },
+    {
+      "lambdaPerHour": 21.4149253091,
+      "mMaxFeasible": 22.69,
+      "mBestAtLambda": 21.79,
+      "JBest": -18.1207713385
+    },
+    {
+      "lambdaPerHour": 22.7528734568,
+      "mMaxFeasible": 22.69,
+      "mBestAtLambda": 21.7,
+      "JBest": -19.4587210691
+    },
+    {
+      "lambdaPerHour": 24.1744130819,
+      "mMaxFeasible": 22.68,
+      "mBestAtLambda": 21.62,
+      "JBest": -20.8802598512
+    },
+    {
+      "lambdaPerHour": 25.6847667599,
+      "mMaxFeasible": 22.68,
+      "mBestAtLambda": 21.53,
+      "JBest": -22.3906125282
+    },
+    {
+      "lambdaPerHour": 27.289483359,
+      "mMaxFeasible": 22.65,
+      "mBestAtLambda": 21.44,
+      "JBest": -23.9953294914
+    },
+    {
+      "lambdaPerHour": 28.9944584259,
+      "mMaxFeasible": 22.56,
+      "mBestAtLambda": 21.35,
+      "JBest": -25.7003062853
+    },
+    {
+      "lambdaPerHour": 30.8059558458,
+      "mMaxFeasible": 22.47,
+      "mBestAtLambda": 21.27,
+      "JBest": -27.5118024446
+    },
+    {
+      "lambdaPerHour": 32.7306308548,
+      "mMaxFeasible": 22.39,
+      "mBestAtLambda": 21.18,
+      "JBest": -29.4364765971
+    },
+    {
+      "lambdaPerHour": 34.7755544907,
+      "mMaxFeasible": 22.3,
+      "mBestAtLambda": 21.09,
+      "JBest": -31.4814007414
+    },
+    {
+      "lambdaPerHour": 36.9482395711,
+      "mMaxFeasible": 22.21,
+      "mBestAtLambda": 21,
+      "JBest": -33.6540876927
+    },
+    {
+      "lambdaPerHour": 39.2566682946,
+      "mMaxFeasible": 22.12,
+      "mBestAtLambda": 20.92,
+      "JBest": -35.9625147382
+    },
+    {
+      "lambdaPerHour": 41.7093215667,
+      "mMaxFeasible": 22.04,
+      "mBestAtLambda": 20.83,
+      "JBest": -38.4151672982
+    },
+    {
+      "lambdaPerHour": 44.3152101574,
+      "mMaxFeasible": 21.95,
+      "mBestAtLambda": 20.74,
+      "JBest": -41.0210565415
+    },
+    {
+      "lambdaPerHour": 47.0839078058,
+      "mMaxFeasible": 21.86,
+      "mBestAtLambda": 20.66,
+      "JBest": -43.789756044
+    },
+    {
+      "lambdaPerHour": 50.0255863934,
+      "mMaxFeasible": 21.77,
+      "mBestAtLambda": 20.57,
+      "JBest": -46.731432697
+    },
+    {
+      "lambdaPerHour": 53.1510533136,
+      "mMaxFeasible": 21.69,
+      "mBestAtLambda": 20.48,
+      "JBest": -49.8568990497
+    },
+    {
+      "lambdaPerHour": 56.4717911777,
+      "mMaxFeasible": 21.6,
+      "mBestAtLambda": 20.39,
+      "JBest": -53.1776377105
+    },
+    {
+      "lambdaPerHour": 60,
+      "mMaxFeasible": 21.51,
+      "mBestAtLambda": 20.31,
+      "JBest": -56.7058479689
+    }
+  ],
+  "bootRegion": [
+    {
+      "tBoot": 5,
+      "nonEmpty": true,
+      "mMax": 19.32
+    },
+    {
+      "tBoot": 10,
+      "nonEmpty": true,
+      "mMax": 20.74
+    },
+    {
+      "tBoot": 20,
+      "nonEmpty": true,
+      "mMax": 21.91
+    },
+    {
+      "tBoot": 40,
+      "nonEmpty": true,
+      "mMax": 22.99
+    }
+  ],
+  "daa": [
+    {
+      "targetSeconds": 1,
+      "m": 23.1105662594,
+      "deltaMin": 43.3083250094,
+      "feasible": false,
+      "J": 1.75114311597,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 2,
+      "m": 24.1388336729,
+      "deltaMin": 86.2513600605,
+      "feasible": false,
+      "J": 2.00426396218,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 5,
+      "m": 25.5804282555,
+      "deltaMin": 230.844316714,
+      "feasible": false,
+      "J": 2.25829499812,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 10,
+      "m": 26.6875132661,
+      "deltaMin": 494.953469101,
+      "feasible": false,
+      "J": 2.26797747864,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 20,
+      "m": 27.4859039976,
+      "deltaMin": 859.324995132,
+      "feasible": false,
+      "J": 2.06351773718,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 30,
+      "m": 28.5190979747,
+      "deltaMin": 1756.55854534,
+      "feasible": false,
+      "J": 1.28074310165,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 60,
+      "m": 29.2432971869,
+      "deltaMin": 2900.50163607,
+      "feasible": false,
+      "J": 0.104895944519,
+      "JBestAtSameLambda": 1.7194651365
+    },
+    {
+      "targetSeconds": 300,
+      "m": 31.785412055,
+      "deltaMin": 16884.0964671,
+      "feasible": false,
+      "J": -16.1634910008,
+      "JBestAtSameLambda": 1.7194651365
+    }
+  ]
+}

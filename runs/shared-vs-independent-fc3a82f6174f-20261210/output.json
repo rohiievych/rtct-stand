@@ -1,0 +1,2770 @@
+{
+  "epsMax": 0.0104511792856,
+  "asymptote": {
+    "sigma0": 170.370729578,
+    "sigma1": 581.17909615
+  },
+  "rows": [
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 250,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 49.624071705,
+        "survive": 16.541357235
+      },
+      "exact": null,
+      "full": {
+        "devices": 53,
+        "unitChannels": 53,
+        "missRate": 0.00661,
+        "evictionsPerIdentityPer20h": 0.0028,
+        "answeredPerPulse": 248.3475,
+        "probes": 12
+      },
+      "fullStrict": {
+        "devices": 60,
+        "unitChannels": 60,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 12
+      },
+      "survive": {
+        "devices": 20,
+        "unitChannels": 20,
+        "missRate": 0.5971,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100.725,
+        "probes": 10
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 250,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 49.624071705,
+        "survive": 16.541357235
+      },
+      "exact": null,
+      "full": {
+        "devices": 52,
+        "unitChannels": 52,
+        "missRate": 0.00819,
+        "evictionsPerIdentityPer20h": 0.0026,
+        "answeredPerPulse": 247.9525,
+        "probes": 12
+      },
+      "fullStrict": {
+        "devices": 59,
+        "unitChannels": 59,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 12
+      },
+      "survive": {
+        "devices": 20,
+        "unitChannels": 20,
+        "missRate": 0.59525,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 101.1875,
+        "probes": 10
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 500,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 99.24814341,
+        "survive": 33.08271447
+      },
+      "exact": null,
+      "full": {
+        "devices": 101,
+        "unitChannels": 101,
+        "missRate": 0.010105,
+        "evictionsPerIdentityPer20h": 0.011,
+        "answeredPerPulse": 494.9475,
+        "probes": 14
+      },
+      "fullStrict": {
+        "devices": 113,
+        "unitChannels": 113,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 14
+      },
+      "survive": {
+        "devices": 38,
+        "unitChannels": 38,
+        "missRate": 0.617925,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 191.0375,
+        "probes": 12
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 500,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 99.24814341,
+        "survive": 33.08271447
+      },
+      "exact": null,
+      "full": {
+        "devices": 101,
+        "unitChannels": 101,
+        "missRate": 0.009295,
+        "evictionsPerIdentityPer20h": 0.0058,
+        "answeredPerPulse": 495.3525,
+        "probes": 14
+      },
+      "fullStrict": {
+        "devices": 112,
+        "unitChannels": 112,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 14
+      },
+      "survive": {
+        "devices": 37,
+        "unitChannels": 37,
+        "missRate": 0.624585,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 187.7075,
+        "probes": 12
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 1000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 198.49628682,
+        "survive": 66.16542894
+      },
+      "exact": null,
+      "full": {
+        "devices": 200,
+        "unitChannels": 200,
+        "missRate": 0.00916,
+        "evictionsPerIdentityPer20h": 0.0095,
+        "answeredPerPulse": 990.84,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 212,
+        "unitChannels": 212,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 74,
+        "unitChannels": 74,
+        "missRate": 0.62651,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 373.49,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 1000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 198.49628682,
+        "survive": 66.16542894
+      },
+      "exact": null,
+      "full": {
+        "devices": 200,
+        "unitChannels": 200,
+        "missRate": 0.01029,
+        "evictionsPerIdentityPer20h": 0.0119,
+        "answeredPerPulse": 989.71,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 216,
+        "unitChannels": 216,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 73,
+        "unitChannels": 73,
+        "missRate": 0.631565,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 368.435,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 2000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 396.99257364,
+        "survive": 132.33085788
+      },
+      "exact": null,
+      "full": {
+        "devices": 395,
+        "unitChannels": 395,
+        "missRate": 0.009725,
+        "evictionsPerIdentityPer20h": 0.0181,
+        "answeredPerPulse": 1980.55,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 417,
+        "unitChannels": 417,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 143,
+        "unitChannels": 143,
+        "missRate": 0.639165,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 721.67,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 2000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 396.99257364,
+        "survive": 132.33085788
+      },
+      "exact": null,
+      "full": {
+        "devices": 397,
+        "unitChannels": 397,
+        "missRate": 0.009875,
+        "evictionsPerIdentityPer20h": 0.0165,
+        "answeredPerPulse": 1980.25,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 420,
+        "unitChannels": 420,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 140,
+        "unitChannels": 140,
+        "missRate": 0.645895,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 708.21,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 4000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 793.98514728,
+        "survive": 264.66171576
+      },
+      "exact": null,
+      "full": {
+        "devices": 789,
+        "unitChannels": 789,
+        "missRate": 0.01027,
+        "evictionsPerIdentityPer20h": 0.0151,
+        "answeredPerPulse": 3958.92,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 835,
+        "unitChannels": 835,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 276,
+        "unitChannels": 276,
+        "missRate": 0.65289,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1388.44,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 4000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 793.98514728,
+        "survive": 264.66171576
+      },
+      "exact": null,
+      "full": {
+        "devices": 792,
+        "unitChannels": 792,
+        "missRate": 0.01025,
+        "evictionsPerIdentityPer20h": 0.0163,
+        "answeredPerPulse": 3959,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 830,
+        "unitChannels": 830,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 274,
+        "unitChannels": 274,
+        "missRate": 0.65562,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1377.52,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 8000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 1587.97029456,
+        "survive": 529.32343152
+      },
+      "exact": null,
+      "full": {
+        "devices": 1572,
+        "unitChannels": 1572,
+        "missRate": 0.010085,
+        "evictionsPerIdentityPer20h": 0.0286,
+        "answeredPerPulse": 7919.32,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 1623,
+        "unitChannels": 1623,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 542,
+        "unitChannels": 542,
+        "missRate": 0.658935,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2728.52,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 8000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 1587.97029456,
+        "survive": 529.32343152
+      },
+      "exact": null,
+      "full": {
+        "devices": 1570,
+        "unitChannels": 1570,
+        "missRate": 0.01037,
+        "evictionsPerIdentityPer20h": 0.0309,
+        "answeredPerPulse": 7917.04,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 1620,
+        "unitChannels": 1620,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 537,
+        "unitChannels": 537,
+        "missRate": 0.661325,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2709.4,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 16000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 3175.94058912,
+        "survive": 1058.64686304
+      },
+      "exact": null,
+      "full": {
+        "devices": 3146,
+        "unitChannels": 3146,
+        "missRate": 0.01045,
+        "evictionsPerIdentityPer20h": 0.050375,
+        "answeredPerPulse": 15832.8,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 3223,
+        "unitChannels": 3223,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 1069,
+        "unitChannels": 1069,
+        "missRate": 0.662671875,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5397.25,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 16000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 3175.94058912,
+        "survive": 1058.64686304
+      },
+      "exact": null,
+      "full": {
+        "devices": 3146,
+        "unitChannels": 3146,
+        "missRate": 0.010171875,
+        "evictionsPerIdentityPer20h": 0.0403125,
+        "answeredPerPulse": 15837.25,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 3220,
+        "unitChannels": 3220,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 1069,
+        "unitChannels": 1069,
+        "missRate": 0.66313125,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5389.9,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 32000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 6351.88117824,
+        "survive": 2117.29372608
+      },
+      "exact": null,
+      "full": {
+        "devices": 6291,
+        "unitChannels": 6291,
+        "missRate": 0.0104328125,
+        "evictionsPerIdentityPer20h": 0.0395,
+        "answeredPerPulse": 31666.15,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 6440,
+        "unitChannels": 6440,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 2138,
+        "unitChannels": 2138,
+        "missRate": 0.662553125,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10798.3,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 32000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 6351.88117824,
+        "survive": 2117.29372608
+      },
+      "exact": null,
+      "full": {
+        "devices": 6292,
+        "unitChannels": 6292,
+        "missRate": 0.0103859375,
+        "evictionsPerIdentityPer20h": 0.049125,
+        "answeredPerPulse": 31667.65,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 6421,
+        "unitChannels": 6421,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 2142,
+        "unitChannels": 2142,
+        "missRate": 0.66318125,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10778.2,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 64000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 12703.7623565,
+        "survive": 4234.58745216
+      },
+      "exact": null,
+      "full": {
+        "devices": 12556,
+        "unitChannels": 12556,
+        "missRate": 0.0104453125,
+        "evictionsPerIdentityPer20h": 0.054390625,
+        "answeredPerPulse": 63331.5,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 12790,
+        "unitChannels": 12790,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 4259,
+        "unitChannels": 4259,
+        "missRate": 0.66403671875,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21501.65,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 64000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 12703.7623565,
+        "survive": 4234.58745216
+      },
+      "exact": null,
+      "full": {
+        "devices": 12581,
+        "unitChannels": 12581,
+        "missRate": 0.01041015625,
+        "evictionsPerIdentityPer20h": 0.0531875,
+        "answeredPerPulse": 63333.75,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 12820,
+        "unitChannels": 12820,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 4271,
+        "unitChannels": 4271,
+        "missRate": 0.6643734375,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21480.1,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 0,
+      "migrate": null,
+      "k": 100000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 19849.628682,
+        "survive": 6616.542894
+      },
+      "exact": null,
+      "full": {
+        "devices": 19603,
+        "unitChannels": 19603,
+        "missRate": 0.01042,
+        "evictionsPerIdentityPer20h": 0.05504,
+        "answeredPerPulse": 98958,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 19913,
+        "unitChannels": 19913,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 6636,
+        "unitChannels": 6636,
+        "missRate": 0.6649955,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33500.45,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 0,
+      "migrate": null,
+      "k": 100000,
+      "eta": 5.03787761484,
+      "predicted": {
+        "full": 19849.628682,
+        "survive": 6616.542894
+      },
+      "exact": null,
+      "full": {
+        "devices": 19642,
+        "unitChannels": 19642,
+        "missRate": 0.010434,
+        "evictionsPerIdentityPer20h": 0.05439,
+        "answeredPerPulse": 98956.6,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 19993,
+        "unitChannels": 19993,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 6648,
+        "unitChannels": 6648,
+        "missRate": 0.6643695,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33563.05,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 250,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.291790311479,
+        "missRate": 0.000190026603725,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199972,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.291790311479,
+        "missRate": 0.000190026603725,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199972,
+        "probes": 2,
+        "policy": "edf"
+      },
+      "surviveGrey": 3,
+      "surviveEdf": 2
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 500,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.57772604285,
+        "missRate": 0.000502606012173,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198963,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.57772604285,
+        "missRate": 0.000502606012173,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198963,
+        "probes": 2,
+        "policy": "edf"
+      },
+      "surviveGrey": 3,
+      "surviveEdf": 2
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 1000,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 2,
+        "meanBusy": 1.15616316106,
+        "missRate": 0.00590881118321,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199871,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 1.15616316106,
+        "missRate": 0.00590881118321,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199871,
+        "probes": 2,
+        "policy": "edf"
+      },
+      "surviveGrey": 3,
+      "surviveEdf": 2
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 2000,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 3,
+        "meanBusy": 2.31796963069,
+        "missRate": 0.00892348585533,
+        "evictionsPerIdentityPer20h": 0.0001,
+        "challenges": 200146,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 0.77797960551,
+        "missRate": 0.666608375886,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200146,
+        "probes": 4,
+        "policy": "grey"
+      },
+      "surviveGrey": 4,
+      "surviveEdf": 4
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 4000,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 6,
+        "meanBusy": 4.64558508275,
+        "missRate": 0.000426221123519,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199427,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 5,
+        "meanBusy": 1.54858980075,
+        "missRate": 0.666675023944,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199427,
+        "probes": 6,
+        "policy": "grey"
+      },
+      "surviveGrey": 5,
+      "surviveEdf": 5
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 8000,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 10,
+        "meanBusy": 9.31544393238,
+        "missRate": 0.00315556642917,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200281,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 5,
+        "meanBusy": 3.09186858868,
+        "missRate": 0.666523534434,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200281,
+        "probes": 6,
+        "policy": "grey"
+      },
+      "surviveGrey": 5,
+      "surviveEdf": 10
+    },
+    {
+      "schedule": "independent",
+      "sigma": 0,
+      "k": 16000,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 19,
+        "meanBusy": 18.5479103648,
+        "missRate": 0.00306037918692,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 319895,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 9,
+        "meanBusy": 6.21306093575,
+        "missRate": 0.666465559012,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 319895,
+        "probes": 8,
+        "policy": "grey"
+      },
+      "surviveGrey": 9,
+      "surviveEdf": 19
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 250,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 169.28068109,
+        "survive": 56.4268936967
+      },
+      "exact": {
+        "full": 168,
+        "fullStrict": 170,
+        "survive": 57
+      },
+      "full": {
+        "devices": 168,
+        "unitChannels": 168,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 248,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 170,
+        "unitChannels": 170,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 57,
+        "unitChannels": 57,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 84,
+        "probes": 12
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 250,
+      "eta": 1,
+      "predicted": {
+        "full": 250,
+        "survive": 83.3333333333
+      },
+      "exact": {
+        "full": 248,
+        "fullStrict": 250,
+        "survive": 84
+      },
+      "full": {
+        "devices": 248,
+        "unitChannels": 248,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 248,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 250,
+        "unitChannels": 250,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 84,
+        "unitChannels": 84,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 84,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 250,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 169.28068109,
+        "survive": 56.4268936967
+      },
+      "exact": {
+        "full": 168,
+        "fullStrict": 170,
+        "survive": 57
+      },
+      "full": {
+        "devices": 168,
+        "unitChannels": 168,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 248,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 170,
+        "unitChannels": 170,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 57,
+        "unitChannels": 57,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 84,
+        "probes": 12
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 250,
+      "eta": 1,
+      "predicted": {
+        "full": 250,
+        "survive": 83.3333333333
+      },
+      "exact": {
+        "full": 248,
+        "fullStrict": 250,
+        "survive": 84
+      },
+      "full": {
+        "devices": 248,
+        "unitChannels": 248,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 248,
+        "probes": 16
+      },
+      "fullStrict": {
+        "devices": 250,
+        "unitChannels": 250,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 250,
+        "probes": 16
+      },
+      "survive": {
+        "devices": 84,
+        "unitChannels": 84,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 84,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 500,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 338.56136218,
+        "survive": 112.853787393
+      },
+      "exact": {
+        "full": 336,
+        "fullStrict": 339,
+        "survive": 114
+      },
+      "full": {
+        "devices": 336,
+        "unitChannels": 336,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 496,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 339,
+        "unitChannels": 339,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 114,
+        "unitChannels": 114,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 168,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 500,
+      "eta": 1,
+      "predicted": {
+        "full": 500,
+        "survive": 166.666666667
+      },
+      "exact": {
+        "full": 495,
+        "fullStrict": 500,
+        "survive": 167
+      },
+      "full": {
+        "devices": 495,
+        "unitChannels": 495,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.0665,
+        "answeredPerPulse": 495,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 500,
+        "unitChannels": 500,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 167,
+        "unitChannels": 167,
+        "missRate": 0.666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 167,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 500,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 338.56136218,
+        "survive": 112.853787393
+      },
+      "exact": {
+        "full": 336,
+        "fullStrict": 339,
+        "survive": 114
+      },
+      "full": {
+        "devices": 336,
+        "unitChannels": 336,
+        "missRate": 0.008,
+        "evictionsPerIdentityPer20h": 0.0532,
+        "answeredPerPulse": 496,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 339,
+        "unitChannels": 339,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 114,
+        "unitChannels": 114,
+        "missRate": 0.664,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 168,
+        "probes": 14
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 500,
+      "eta": 1,
+      "predicted": {
+        "full": 500,
+        "survive": 166.666666667
+      },
+      "exact": {
+        "full": 495,
+        "fullStrict": 500,
+        "survive": 167
+      },
+      "full": {
+        "devices": 495,
+        "unitChannels": 495,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.0665,
+        "answeredPerPulse": 495,
+        "probes": 18
+      },
+      "fullStrict": {
+        "devices": 500,
+        "unitChannels": 500,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 500,
+        "probes": 18
+      },
+      "survive": {
+        "devices": 167,
+        "unitChannels": 167,
+        "missRate": 0.666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 167,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 1000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 677.122724361,
+        "survive": 225.707574787
+      },
+      "exact": {
+        "full": 671,
+        "fullStrict": 678,
+        "survive": 227
+      },
+      "full": {
+        "devices": 671,
+        "unitChannels": 671,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 990,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 678,
+        "unitChannels": 678,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 227,
+        "unitChannels": 227,
+        "missRate": 0.665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 335,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 1000,
+      "eta": 1,
+      "predicted": {
+        "full": 1000,
+        "survive": 333.333333333
+      },
+      "exact": {
+        "full": 990,
+        "fullStrict": 1000,
+        "survive": 334
+      },
+      "full": {
+        "devices": 990,
+        "unitChannels": 990,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 990,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 1000,
+        "unitChannels": 1000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 334,
+        "unitChannels": 334,
+        "missRate": 0.666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 334,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 1000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 677.122724361,
+        "survive": 225.707574787
+      },
+      "exact": {
+        "full": 671,
+        "fullStrict": 678,
+        "survive": 227
+      },
+      "full": {
+        "devices": 671,
+        "unitChannels": 671,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 990,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 678,
+        "unitChannels": 678,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 227,
+        "unitChannels": 227,
+        "missRate": 0.665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 335,
+        "probes": 16
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 1000,
+      "eta": 1,
+      "predicted": {
+        "full": 1000,
+        "survive": 333.333333333
+      },
+      "exact": {
+        "full": 990,
+        "fullStrict": 1000,
+        "survive": 334
+      },
+      "full": {
+        "devices": 990,
+        "unitChannels": 990,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 990,
+        "probes": 20
+      },
+      "fullStrict": {
+        "devices": 1000,
+        "unitChannels": 1000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1000,
+        "probes": 20
+      },
+      "survive": {
+        "devices": 334,
+        "unitChannels": 334,
+        "missRate": 0.666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 334,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 2000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 1354.24544872,
+        "survive": 451.415149574
+      },
+      "exact": {
+        "full": 1341,
+        "fullStrict": 1355,
+        "survive": 452
+      },
+      "full": {
+        "devices": 1341,
+        "unitChannels": 1341,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 1980,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 1355,
+        "unitChannels": 1355,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 452,
+        "unitChannels": 452,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 667,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 2000,
+      "eta": 1,
+      "predicted": {
+        "full": 2000,
+        "survive": 666.666666667
+      },
+      "exact": {
+        "full": 1980,
+        "fullStrict": 2000,
+        "survive": 667
+      },
+      "full": {
+        "devices": 1980,
+        "unitChannels": 1980,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 1980,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 2000,
+        "unitChannels": 2000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 667,
+        "unitChannels": 667,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 667,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 2000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 1354.24544872,
+        "survive": 451.415149574
+      },
+      "exact": {
+        "full": 1341,
+        "fullStrict": 1355,
+        "survive": 452
+      },
+      "full": {
+        "devices": 1341,
+        "unitChannels": 1341,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 1980,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 1355,
+        "unitChannels": 1355,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 452,
+        "unitChannels": 452,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 667,
+        "probes": 18
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 2000,
+      "eta": 1,
+      "predicted": {
+        "full": 2000,
+        "survive": 666.666666667
+      },
+      "exact": {
+        "full": 1980,
+        "fullStrict": 2000,
+        "survive": 667
+      },
+      "full": {
+        "devices": 1980,
+        "unitChannels": 1980,
+        "missRate": 0.01,
+        "evictionsPerIdentityPer20h": 0.066,
+        "answeredPerPulse": 1980,
+        "probes": 22
+      },
+      "fullStrict": {
+        "devices": 2000,
+        "unitChannels": 2000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2000,
+        "probes": 22
+      },
+      "survive": {
+        "devices": 667,
+        "unitChannels": 667,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 667,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 4000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 2708.49089744,
+        "survive": 902.830299148
+      },
+      "exact": {
+        "full": 2681,
+        "fullStrict": 2709,
+        "survive": 904
+      },
+      "full": {
+        "devices": 2681,
+        "unitChannels": 2681,
+        "missRate": 0.01025,
+        "evictionsPerIdentityPer20h": 0.0656,
+        "answeredPerPulse": 3959,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 2709,
+        "unitChannels": 2709,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 904,
+        "unitChannels": 904,
+        "missRate": 0.66625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1335,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 4000,
+      "eta": 1,
+      "predicted": {
+        "full": 4000,
+        "survive": 1333.33333333
+      },
+      "exact": {
+        "full": 3959,
+        "fullStrict": 4000,
+        "survive": 1334
+      },
+      "full": {
+        "devices": 3959,
+        "unitChannels": 3959,
+        "missRate": 0.01025,
+        "evictionsPerIdentityPer20h": 0.0656,
+        "answeredPerPulse": 3959,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 4000,
+        "unitChannels": 4000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 1334,
+        "unitChannels": 1334,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1334,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 4000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 2708.49089744,
+        "survive": 902.830299148
+      },
+      "exact": {
+        "full": 2681,
+        "fullStrict": 2709,
+        "survive": 904
+      },
+      "full": {
+        "devices": 2681,
+        "unitChannels": 2681,
+        "missRate": 0.01025,
+        "evictionsPerIdentityPer20h": 0.0656,
+        "answeredPerPulse": 3959,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 2709,
+        "unitChannels": 2709,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 904,
+        "unitChannels": 904,
+        "missRate": 0.66625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1335,
+        "probes": 20
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 4000,
+      "eta": 1,
+      "predicted": {
+        "full": 4000,
+        "survive": 1333.33333333
+      },
+      "exact": {
+        "full": 3959,
+        "fullStrict": 4000,
+        "survive": 1334
+      },
+      "full": {
+        "devices": 3959,
+        "unitChannels": 3959,
+        "missRate": 0.01025,
+        "evictionsPerIdentityPer20h": 0.0656,
+        "answeredPerPulse": 3959,
+        "probes": 24
+      },
+      "fullStrict": {
+        "devices": 4000,
+        "unitChannels": 4000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 4000,
+        "probes": 24
+      },
+      "survive": {
+        "devices": 1334,
+        "unitChannels": 1334,
+        "missRate": 0.6665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 1334,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 8000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 5416.98179489,
+        "survive": 1805.6605983
+      },
+      "exact": {
+        "full": 5361,
+        "fullStrict": 5417,
+        "survive": 1806
+      },
+      "full": {
+        "devices": 5361,
+        "unitChannels": 5361,
+        "missRate": 0.010375,
+        "evictionsPerIdentityPer20h": 0.0664,
+        "answeredPerPulse": 7917,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 5417,
+        "unitChannels": 5417,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 1806,
+        "unitChannels": 1806,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2667,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 8000,
+      "eta": 1,
+      "predicted": {
+        "full": 8000,
+        "survive": 2666.66666667
+      },
+      "exact": {
+        "full": 7917,
+        "fullStrict": 8000,
+        "survive": 2667
+      },
+      "full": {
+        "devices": 7917,
+        "unitChannels": 7917,
+        "missRate": 0.010375,
+        "evictionsPerIdentityPer20h": 0.0664,
+        "answeredPerPulse": 7917,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 8000,
+        "unitChannels": 8000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 2667,
+        "unitChannels": 2667,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2667,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 8000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 5416.98179489,
+        "survive": 1805.6605983
+      },
+      "exact": {
+        "full": 5361,
+        "fullStrict": 5417,
+        "survive": 1806
+      },
+      "full": {
+        "devices": 5361,
+        "unitChannels": 5361,
+        "missRate": 0.010375,
+        "evictionsPerIdentityPer20h": 0.0664,
+        "answeredPerPulse": 7917,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 5417,
+        "unitChannels": 5417,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 1806,
+        "unitChannels": 1806,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2667,
+        "probes": 22
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 8000,
+      "eta": 1,
+      "predicted": {
+        "full": 8000,
+        "survive": 2666.66666667
+      },
+      "exact": {
+        "full": 7917,
+        "fullStrict": 8000,
+        "survive": 2667
+      },
+      "full": {
+        "devices": 7917,
+        "unitChannels": 7917,
+        "missRate": 0.010375,
+        "evictionsPerIdentityPer20h": 0.0664,
+        "answeredPerPulse": 7917,
+        "probes": 26
+      },
+      "fullStrict": {
+        "devices": 8000,
+        "unitChannels": 8000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 8000,
+        "probes": 26
+      },
+      "survive": {
+        "devices": 2667,
+        "unitChannels": 2667,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 2667,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 16000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 10833.9635898,
+        "survive": 3611.32119659
+      },
+      "exact": {
+        "full": 10721,
+        "fullStrict": 10834,
+        "survive": 3612
+      },
+      "full": {
+        "devices": 10721,
+        "unitChannels": 10721,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 15833,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 10834,
+        "unitChannels": 10834,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 3612,
+        "unitChannels": 3612,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5334,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 16000,
+      "eta": 1,
+      "predicted": {
+        "full": 16000,
+        "survive": 5333.33333333
+      },
+      "exact": {
+        "full": 15833,
+        "fullStrict": 16000,
+        "survive": 5334
+      },
+      "full": {
+        "devices": 15833,
+        "unitChannels": 15833,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 15833,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 16000,
+        "unitChannels": 16000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 5334,
+        "unitChannels": 5334,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5334,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 16000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 10833.9635898,
+        "survive": 3611.32119659
+      },
+      "exact": {
+        "full": 10721,
+        "fullStrict": 10834,
+        "survive": 3612
+      },
+      "full": {
+        "devices": 10721,
+        "unitChannels": 10721,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 15833,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 10834,
+        "unitChannels": 10834,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 3612,
+        "unitChannels": 3612,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5334,
+        "probes": 24
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 16000,
+      "eta": 1,
+      "predicted": {
+        "full": 16000,
+        "survive": 5333.33333333
+      },
+      "exact": {
+        "full": 15833,
+        "fullStrict": 16000,
+        "survive": 5334
+      },
+      "full": {
+        "devices": 15833,
+        "unitChannels": 15833,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 15833,
+        "probes": 28
+      },
+      "fullStrict": {
+        "devices": 16000,
+        "unitChannels": 16000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 16000,
+        "probes": 28
+      },
+      "survive": {
+        "devices": 5334,
+        "unitChannels": 5334,
+        "missRate": 0.666625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 5334,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 32000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 21667.9271796,
+        "survive": 7222.64239318
+      },
+      "exact": {
+        "full": 21442,
+        "fullStrict": 21668,
+        "survive": 7223
+      },
+      "full": {
+        "devices": 21442,
+        "unitChannels": 21442,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 31666,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 21668,
+        "unitChannels": 21668,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 7223,
+        "unitChannels": 7223,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10667,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 32000,
+      "eta": 1,
+      "predicted": {
+        "full": 32000,
+        "survive": 10666.6666667
+      },
+      "exact": {
+        "full": 31666,
+        "fullStrict": 32000,
+        "survive": 10667
+      },
+      "full": {
+        "devices": 31666,
+        "unitChannels": 31666,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 31666,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 32000,
+        "unitChannels": 32000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 10667,
+        "unitChannels": 10667,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10667,
+        "probes": 28
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 32000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 21667.9271796,
+        "survive": 7222.64239318
+      },
+      "exact": {
+        "full": 21442,
+        "fullStrict": 21668,
+        "survive": 7223
+      },
+      "full": {
+        "devices": 21442,
+        "unitChannels": 21442,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 31666,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 21668,
+        "unitChannels": 21668,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 7223,
+        "unitChannels": 7223,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10667,
+        "probes": 26
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 32000,
+      "eta": 1,
+      "predicted": {
+        "full": 32000,
+        "survive": 10666.6666667
+      },
+      "exact": {
+        "full": 31666,
+        "fullStrict": 32000,
+        "survive": 10667
+      },
+      "full": {
+        "devices": 31666,
+        "unitChannels": 31666,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 31666,
+        "probes": 30
+      },
+      "fullStrict": {
+        "devices": 32000,
+        "unitChannels": 32000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 32000,
+        "probes": 30
+      },
+      "survive": {
+        "devices": 10667,
+        "unitChannels": 10667,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 10667,
+        "probes": 28
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 64000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 43335.8543591,
+        "survive": 14445.2847864
+      },
+      "exact": {
+        "full": 42884,
+        "fullStrict": 43336,
+        "survive": 14446
+      },
+      "full": {
+        "devices": 42884,
+        "unitChannels": 42884,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 63332,
+        "probes": 32
+      },
+      "fullStrict": {
+        "devices": 43336,
+        "unitChannels": 43336,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 32
+      },
+      "survive": {
+        "devices": 14446,
+        "unitChannels": 14446,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21334,
+        "probes": 28
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 64000,
+      "eta": 1,
+      "predicted": {
+        "full": 64000,
+        "survive": 21333.3333333
+      },
+      "exact": {
+        "full": 63332,
+        "fullStrict": 64000,
+        "survive": 21334
+      },
+      "full": {
+        "devices": 63332,
+        "unitChannels": 63332,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 63332,
+        "probes": 32
+      },
+      "fullStrict": {
+        "devices": 64000,
+        "unitChannels": 64000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 32
+      },
+      "survive": {
+        "devices": 21334,
+        "unitChannels": 21334,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21334,
+        "probes": 30
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 64000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 43335.8543591,
+        "survive": 14445.2847864
+      },
+      "exact": {
+        "full": 42884,
+        "fullStrict": 43336,
+        "survive": 14446
+      },
+      "full": {
+        "devices": 42884,
+        "unitChannels": 42884,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 63332,
+        "probes": 32
+      },
+      "fullStrict": {
+        "devices": 43336,
+        "unitChannels": 43336,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 32
+      },
+      "survive": {
+        "devices": 14446,
+        "unitChannels": 14446,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21334,
+        "probes": 28
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 64000,
+      "eta": 1,
+      "predicted": {
+        "full": 64000,
+        "survive": 21333.3333333
+      },
+      "exact": {
+        "full": 63332,
+        "fullStrict": 64000,
+        "survive": 21334
+      },
+      "full": {
+        "devices": 63332,
+        "unitChannels": 63332,
+        "missRate": 0.0104375,
+        "evictionsPerIdentityPer20h": 0.062625,
+        "answeredPerPulse": 63332,
+        "probes": 32
+      },
+      "fullStrict": {
+        "devices": 64000,
+        "unitChannels": 64000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 64000,
+        "probes": 32
+      },
+      "survive": {
+        "devices": 21334,
+        "unitChannels": 21334,
+        "missRate": 0.66665625,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 21334,
+        "probes": 30
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": true,
+      "k": 100000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 67712.2724361,
+        "survive": 22570.7574787
+      },
+      "exact": {
+        "full": 67005,
+        "fullStrict": 67713,
+        "survive": 22572
+      },
+      "full": {
+        "devices": 67005,
+        "unitChannels": 67005,
+        "missRate": 0.01045,
+        "evictionsPerIdentityPer20h": 0.0627,
+        "answeredPerPulse": 98955,
+        "probes": 34
+      },
+      "fullStrict": {
+        "devices": 67713,
+        "unitChannels": 67713,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 34
+      },
+      "survive": {
+        "devices": 22572,
+        "unitChannels": 22572,
+        "missRate": 0.66665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33335,
+        "probes": 30
+      }
+    },
+    {
+      "schedule": "shared-random",
+      "sigma": 1,
+      "migrate": false,
+      "k": 100000,
+      "eta": 1,
+      "predicted": {
+        "full": 100000,
+        "survive": 33333.3333333
+      },
+      "exact": {
+        "full": 98955,
+        "fullStrict": 100000,
+        "survive": 33334
+      },
+      "full": {
+        "devices": 98955,
+        "unitChannels": 98955,
+        "missRate": 0.01045,
+        "evictionsPerIdentityPer20h": 0.0627,
+        "answeredPerPulse": 98955,
+        "probes": 34
+      },
+      "fullStrict": {
+        "devices": 100000,
+        "unitChannels": 100000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 34
+      },
+      "survive": {
+        "devices": 33334,
+        "unitChannels": 33334,
+        "missRate": 0.66666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33334,
+        "probes": 32
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": true,
+      "k": 100000,
+      "eta": 1.4768371582,
+      "predicted": {
+        "full": 67712.2724361,
+        "survive": 22570.7574787
+      },
+      "exact": {
+        "full": 67005,
+        "fullStrict": 67713,
+        "survive": 22572
+      },
+      "full": {
+        "devices": 67005,
+        "unitChannels": 67005,
+        "missRate": 0.01045,
+        "evictionsPerIdentityPer20h": 0.0627,
+        "answeredPerPulse": 98955,
+        "probes": 34
+      },
+      "fullStrict": {
+        "devices": 67713,
+        "unitChannels": 67713,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 34
+      },
+      "survive": {
+        "devices": 22572,
+        "unitChannels": 22572,
+        "missRate": 0.66665,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33335,
+        "probes": 30
+      }
+    },
+    {
+      "schedule": "shared-periodic",
+      "sigma": 1,
+      "migrate": false,
+      "k": 100000,
+      "eta": 1,
+      "predicted": {
+        "full": 100000,
+        "survive": 33333.3333333
+      },
+      "exact": {
+        "full": 98955,
+        "fullStrict": 100000,
+        "survive": 33334
+      },
+      "full": {
+        "devices": 98955,
+        "unitChannels": 98955,
+        "missRate": 0.01045,
+        "evictionsPerIdentityPer20h": 0.0627,
+        "answeredPerPulse": 98955,
+        "probes": 34
+      },
+      "fullStrict": {
+        "devices": 100000,
+        "unitChannels": 100000,
+        "missRate": 0,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 100000,
+        "probes": 34
+      },
+      "survive": {
+        "devices": 33334,
+        "unitChannels": 33334,
+        "missRate": 0.66666,
+        "evictionsPerIdentityPer20h": 0,
+        "answeredPerPulse": 33334,
+        "probes": 32
+      }
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 250,
+      "meanLoad": 0.291271111111,
+      "full": {
+        "channels": 2,
+        "meanBusy": 0.288237522489,
+        "missRate": 0.0102764387014,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199972,
+        "probes": 2
+      },
+      "survive": {
+        "channels": 2,
+        "meanBusy": 0.288237522489,
+        "missRate": 0.0102764387014,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199972,
+        "probes": 2,
+        "policy": "edf"
+      },
+      "surviveGrey": 4,
+      "surviveEdf": 2
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 500,
+      "meanLoad": 0.582542222222,
+      "full": {
+        "channels": 3,
+        "meanBusy": 0.577465366756,
+        "missRate": 0.00354839844594,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198963,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 3,
+        "meanBusy": 0.577465366756,
+        "missRate": 0.00354839844594,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 198963,
+        "probes": 4,
+        "policy": "edf"
+      },
+      "surviveGrey": 4,
+      "surviveEdf": 3
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 1000,
+      "meanLoad": 1.16508444444,
+      "full": {
+        "channels": 4,
+        "meanBusy": 1.16038332871,
+        "missRate": 0.00339218796123,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199871,
+        "probes": 4
+      },
+      "survive": {
+        "channels": 4,
+        "meanBusy": 1.16038332871,
+        "missRate": 0.00339218796123,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199871,
+        "probes": 4,
+        "policy": "edf"
+      },
+      "surviveGrey": 5,
+      "surviveEdf": 4
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 2000,
+      "meanLoad": 2.33016888889,
+      "full": {
+        "channels": 5,
+        "meanBusy": 2.31411402523,
+        "missRate": 0.00761444145774,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200146,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 5,
+        "meanBusy": 2.31411402523,
+        "missRate": 0.00761444145774,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200146,
+        "probes": 6,
+        "policy": "edf"
+      },
+      "surviveGrey": 6,
+      "surviveEdf": 5
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 4000,
+      "meanLoad": 4.66033777778,
+      "full": {
+        "channels": 8,
+        "meanBusy": 4.62869408426,
+        "missRate": 0.00393627743485,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199427,
+        "probes": 6
+      },
+      "survive": {
+        "channels": 7,
+        "meanBusy": 4.58251013688,
+        "missRate": 0.0138747511621,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 199427,
+        "probes": 6,
+        "policy": "edf"
+      },
+      "surviveGrey": 8,
+      "surviveEdf": 7
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 8000,
+      "meanLoad": 9.32067555556,
+      "full": {
+        "channels": 12,
+        "meanBusy": 9.25873966648,
+        "missRate": 0.00803870561861,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200281,
+        "probes": 8
+      },
+      "survive": {
+        "channels": 10,
+        "meanBusy": 3.11357166933,
+        "missRate": 0.666418681752,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 200281,
+        "probes": 8,
+        "policy": "grey"
+      },
+      "surviveGrey": 10,
+      "surviveEdf": 12
+    },
+    {
+      "schedule": "independent",
+      "sigma": 1,
+      "k": 16000,
+      "meanLoad": 18.6413511111,
+      "full": {
+        "channels": 21,
+        "meanBusy": 18.4914047431,
+        "missRate": 0.00771815752044,
+        "evictionsPerIdentityPer20h": 0.0000625,
+        "challenges": 319895,
+        "probes": 10
+      },
+      "survive": {
+        "channels": 15,
+        "meanBusy": 6.21846345955,
+        "missRate": 0.666306131699,
+        "evictionsPerIdentityPer20h": 0,
+        "challenges": 319895,
+        "probes": 8,
+        "policy": "grey"
+      },
+      "surviveGrey": 15,
+      "surviveEdf": 22
+    }
+  ],
+  "ratios": [
+    {
+      "sigma": 0,
+      "k": 250,
+      "full": 26.5,
+      "survive": 10
+    },
+    {
+      "sigma": 0,
+      "k": 500,
+      "full": 50.5,
+      "survive": 19
+    },
+    {
+      "sigma": 0,
+      "k": 1000,
+      "full": 100,
+      "survive": 37
+    },
+    {
+      "sigma": 0,
+      "k": 2000,
+      "full": 131.666666667,
+      "survive": 35.75
+    },
+    {
+      "sigma": 0,
+      "k": 4000,
+      "full": 131.5,
+      "survive": 55.2
+    },
+    {
+      "sigma": 0,
+      "k": 8000,
+      "full": 157.2,
+      "survive": 108.4
+    },
+    {
+      "sigma": 0,
+      "k": 16000,
+      "full": 165.578947368,
+      "survive": 118.777777778
+    },
+    {
+      "sigma": 1,
+      "k": 250,
+      "full": 84,
+      "survive": 28.5
+    },
+    {
+      "sigma": 1,
+      "k": 500,
+      "full": 112,
+      "survive": 38
+    },
+    {
+      "sigma": 1,
+      "k": 1000,
+      "full": 167.75,
+      "survive": 56.75
+    },
+    {
+      "sigma": 1,
+      "k": 2000,
+      "full": 268.2,
+      "survive": 90.4
+    },
+    {
+      "sigma": 1,
+      "k": 4000,
+      "full": 335.125,
+      "survive": 129.142857143
+    },
+    {
+      "sigma": 1,
+      "k": 8000,
+      "full": 446.75,
+      "survive": 180.6
+    },
+    {
+      "sigma": 1,
+      "k": 16000,
+      "full": 510.523809524,
+      "survive": 240.8
+    }
+  ],
+  "exactMismatches": [],
+  "verdict": {
+    "ratio": "confirmed",
+    "exactSigma1": "confirmed"
+  }
+}

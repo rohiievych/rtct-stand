@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="74" y1="16" x2="74" y2="344" stroke="#e3e3e3"/>
+<text x="74" y="362" text-anchor="middle">1</text>
+<line x1="183.60000000000002" y1="16" x2="183.60000000000002" y2="344" stroke="#e3e3e3"/>
+<text x="183.60000000000002" y="362" text-anchor="middle">2</text>
+<line x1="293.20000000000005" y1="16" x2="293.20000000000005" y2="344" stroke="#e3e3e3"/>
+<text x="293.20000000000005" y="362" text-anchor="middle">3</text>
+<line x1="402.8" y1="16" x2="402.8" y2="344" stroke="#e3e3e3"/>
+<text x="402.8" y="362" text-anchor="middle">4</text>
+<line x1="512.4000000000001" y1="16" x2="512.4000000000001" y2="344" stroke="#e3e3e3"/>
+<text x="512.4000000000001" y="362" text-anchor="middle">5</text>
+<line x1="622" y1="16" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="622" y="362" text-anchor="middle">6</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-7</tspan></text>
+<line x1="74" y1="297.14285714285717" x2="622" y2="297.14285714285717" stroke="#e3e3e3"/>
+<text x="68" y="301.14285714285717" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-6</tspan></text>
+<line x1="74" y1="250.28571428571428" x2="622" y2="250.28571428571428" stroke="#e3e3e3"/>
+<text x="68" y="254.28571428571428" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-5</tspan></text>
+<line x1="74" y1="203.42857142857144" x2="622" y2="203.42857142857144" stroke="#e3e3e3"/>
+<text x="68" y="207.42857142857144" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">-4</tspan></text>
+<line x1="74" y1="156.57142857142858" x2="622" y2="156.57142857142858" stroke="#e3e3e3"/>
+<text x="68" y="160.57142857142858" text-anchor="end">0,001</text>
+<line x1="74" y1="109.71428571428572" x2="622" y2="109.71428571428572" stroke="#e3e3e3"/>
+<text x="68" y="113.71428571428572" text-anchor="end">0,01</text>
+<line x1="74" y1="62.85714285714289" x2="622" y2="62.85714285714289" stroke="#e3e3e3"/>
+<text x="68" y="66.85714285714289" text-anchor="end">0,1</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">1</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">поріг послідовних пропусків j*</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">припустима частка ε<tspan dy="0.3em" font-size="75%">max</tspan><tspan dy="-0.3em">​</tspan></text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M74.00,330.91 L183.60,173.46 L293.20,120.97 L402.80,94.73 L512.40,78.98 L622.00,68.49" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="74" cy="330.9107081355665" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="183.60000000000002" cy="173.45535406778325" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="293.20000000000005" cy="120.97023604518884" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="402.8" cy="94.72767703389161" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="512.4000000000001" cy="78.98214162711332" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="622" cy="68.48511802259446" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,294.45 L183.60,155.22 L293.20,108.82 L402.80,85.61 L512.40,71.69 L622.00,62.41" fill="none" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="70.8" y="291.2487638318758" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="180.40000000000003" y="152.02438191593788" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="290.00000000000006" y="105.61625461062526" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="399.6" y="82.41219095796895" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="509.2000000000001" y="68.48975276637513" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<rect x="618.8" y="59.20812730531263" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,257.99 L183.60,136.99 L293.20,96.66 L402.80,76.50 L512.40,64.40 L622.00,56.33" fill="none" stroke="rgb(128,128,128)" stroke-width="1.4" stroke-dasharray="2,2" clip-path="url(#plot)"/>
+<path d="M74,254.14681952818503 L77.52,260.54681952818504 L70.48,260.54681952818504 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M183.60000000000002,133.15340976409252 L187.12000000000003,139.55340976409252 L180.08,139.55340976409252 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M293.20000000000005,92.82227317606171 L296.72,99.22227317606172 L289.68000000000006,99.22227317606172 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M402.8,72.65670488204623 L406.32,79.05670488204623 L399.28000000000003,79.05670488204623 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M512.4000000000001,60.557363905637004 L515.9200000000001,66.95736390563701 L508.8800000000001,66.95736390563701 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<path d="M622,52.491136588030855 L625.52,58.89113658803086 L618.48,58.89113658803086 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<rect x="484.2" y="276" width="129.8" height="60" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="490.2" y1="288" x2="516.2" y2="288" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="503.2" cy="288" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="522.2" y="292">λ = 6 год⁻¹</text>
+<line x1="490.2" y1="306" x2="516.2" y2="306" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<rect x="500" y="302.8" width="6.4" height="6.4" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<text x="522.2" y="310">λ = 1 год⁻¹</text>
+<line x1="490.2" y1="324" x2="516.2" y2="324" stroke="rgb(128,128,128)" stroke-width="1.4" stroke-dasharray="2,2"/>
+<path d="M503.2,320.16 L506.71999999999997,326.56 L499.68,326.56 Z" fill="rgb(128,128,128)" stroke="black" stroke-width="0.8"/>
+<text x="522.2" y="328">λ = 1/6 год⁻¹</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="74" y1="16" x2="74" y2="344" stroke="#e3e3e3"/>
+<text x="74" y="362" text-anchor="middle">0</text>
+<line x1="226.22222222222223" y1="16" x2="226.22222222222223" y2="344" stroke="#e3e3e3"/>
+<text x="226.22222222222223" y="362" text-anchor="middle">20</text>
+<line x1="378.44444444444446" y1="16" x2="378.44444444444446" y2="344" stroke="#e3e3e3"/>
+<text x="378.44444444444446" y="362" text-anchor="middle">40</text>
+<line x1="530.6666666666667" y1="16" x2="530.6666666666667" y2="344" stroke="#e3e3e3"/>
+<text x="530.6666666666667" y="362" text-anchor="middle">60</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">0</text>
+<line x1="74" y1="281.5238095238095" x2="622" y2="281.5238095238095" stroke="#e3e3e3"/>
+<text x="68" y="285.5238095238095" text-anchor="end">0,2</text>
+<line x1="74" y1="219.04761904761904" x2="622" y2="219.04761904761904" stroke="#e3e3e3"/>
+<text x="68" y="223.04761904761904" text-anchor="end">0,4</text>
+<line x1="74" y1="156.57142857142856" x2="622" y2="156.57142857142856" stroke="#e3e3e3"/>
+<text x="68" y="160.57142857142856" text-anchor="end">0,6</text>
+<line x1="74" y1="94.0952380952381" x2="622" y2="94.0952380952381" stroke="#e3e3e3"/>
+<text x="68" y="98.0952380952381" text-anchor="end">0,8</text>
+<line x1="74" y1="31.61904761904765" x2="622" y2="31.61904761904765" stroke="#e3e3e3"/>
+<text x="68" y="35.61904761904765" text-anchor="end">1</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">час відновлення ресурсу входу t<tspan dy="0.3em" font-size="75%">regen</tspan><tspan dy="-0.3em">​</tspan>, год</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">k<tspan dy="0.3em" font-size="75%">sust</tspan><tspan dy="-0.3em">​</tspan> / A</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M74.00,31.62 L81.61,109.58 L96.83,187.49 L119.67,239.51 L165.33,281.04 L256.67,308.76 L439.33,324.84 L622.00,331.01" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="1,0" clip-path="url(#plot)"/>
+<circle cx="74" cy="31.61904761904765" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="81.61111111111111" cy="109.58269463145143" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="96.83333333333333" cy="187.4861686309562" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="119.66666666666666" cy="239.50750141353905" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="165.33333333333331" cy="281.04153054602665" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="256.66666666666663" cy="308.76333433078094" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="439.3333333333333" cy="324.83757775147507" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="622" cy="331.0120839259192" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M74.00,31.62 L81.61,109.71 L96.83,187.81 L119.67,239.87 L165.33,281.52 L256.67,309.29 L439.33,325.62 L622.00,331.50" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<rect x="490.8" y="24" width="123.19999999999999" height="42" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="496.8" y1="36" x2="522.8" y2="36" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="1,0"/>
+<circle cx="509.8" cy="36" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="528.8" y="40">виміряно</text>
+<line x1="496.8" y1="54" x2="522.8" y2="54" stroke="rgb(0,0,0)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<text x="528.8" y="58">вираз (3.13)</text>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "runId": "self-check-fc3a82f6174f-20261206",
+  "slug": "self-check",
+  "title": "Самоперевірка стенду за незалежно обчислюваними величинами",
+  "result": "Стенд",
+  "prediction": "Кожна з чотирьох величин відтворюється з відносною похибкою не більш як 3 %.",
+  "codeHash": "fc3a82f6174f",
+  "dirty": false,
+  "seed": 20261206,
+  "node": "v22.23.5",
+  "params": {
+    "samples": 400000,
+    "tolerance": 0.03,
+    "k": 4000,
+    "horizonHours": 40
+  },
+  "startedAt": "2026-12-15T14:23:31.164Z",
+  "wallSeconds": 0.138698047,
+  "outputSha256": "37f3dbca577ebee889277b2016ec14233e7f1d1a0a7bb2d0445a44ffa141229a"
+}

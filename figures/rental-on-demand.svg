@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="86.80053866892148" y1="16" x2="86.80053866892148" y2="344" stroke="#e3e3e3"/>
+<text x="86.80053866892148" y="362" text-anchor="middle">1</text>
+<line x1="297.6900628158843" y1="16" x2="297.6900628158843" y2="344" stroke="#e3e3e3"/>
+<text x="297.6900628158843" y="362" text-anchor="middle">10</text>
+<line x1="508.57958696284715" y1="16" x2="508.57958696284715" y2="344" stroke="#e3e3e3"/>
+<text x="508.57958696284715" y="362" text-anchor="middle">100</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">1</text>
+<line x1="74" y1="234.66666666666669" x2="622" y2="234.66666666666669" stroke="#e3e3e3"/>
+<text x="68" y="238.66666666666669" text-anchor="end">10</text>
+<line x1="74" y1="125.33333333333334" x2="622" y2="125.33333333333334" stroke="#e3e3e3"/>
+<text x="68" y="129.33333333333334" text-anchor="end">100</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">1000</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">час піднімання орендованої потужності t<tspan dy="0.3em" font-size="75%">boot</tspan><tspan dy="-0.3em">​</tspan>, с</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">виграш G</text>
+<line x1="366.2096545903883" y1="16" x2="366.2096545903883" y2="344" stroke="black" stroke-dasharray="2,3"/>
+<text x="370.2096545903883" y="28" font-size="11">Δ = 21,13 с (σ = 0)</text>
+<line x1="150.28461120846075" y1="16" x2="150.28461120846075" y2="344" stroke="black" stroke-dasharray="2,3"/>
+<text x="154.28461120846075" y="28" font-size="11">Δ − t<tspan dy="0.3em" font-size="75%">1</tspan><tspan dy="-0.3em">​</tspan> (σ = 1)</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M86.80,343.82 L150.28,343.38 L234.21,340.88 L297.69,331.35 L361.17,235.68 L424.66,151.15 L461.79,164.42 L609.20,229.37" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="86.80053866892148" cy="343.8197991637229" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="150.28461120846075" cy="343.3821659887054" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="234.205990276345" cy="340.8837318915166" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="297.6900628158843" cy="331.3493119495121" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="361.1741353554236" cy="235.68218643610842" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="424.65820789496286" cy="151.14575130127872" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="461.794009723655" cy="164.4212411100524" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="609.1994613310786" cy="229.36983522153133" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M86.80,341.71 L150.28,339.25 L234.21,331.16 L297.69,313.56 L361.17,204.98 L424.66,182.50 L461.79,182.50 L609.20,234.67" fill="none" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<circle cx="86.80053866892148" cy="341.70910219596135" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="150.28461120846075" cy="339.25061666511016" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="234.205990276345" cy="331.159506780045" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="297.6900628158843" cy="313.5577940899455" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="361.1741353554236" cy="204.97847712257771" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="424.65820789496286" cy="182.5014094839836" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="461.794009723655" cy="182.5014094839836" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<circle cx="609.1994613310786" cy="234.66666666666669" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M86.80,341.98 L150.28,337.42 L234.21,73.17 L297.69,89.71 L361.17,111.67 L424.66,137.99 L461.79,154.83 L609.20,227.10" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<path d="M86.80053866892148,338.1423762995432 L90.32053866892147,344.54237629954315 L83.28053866892148,344.54237629954315 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M150.28461120846075,333.58423212787795 L153.80461120846076,339.98423212787793 L146.76461120846074,339.98423212787793 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M234.205990276345,69.32807615065022 L237.72599027634502,75.72807615065022 L230.685990276345,75.72807615065022 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M297.6900628158843,85.86667532021369 L301.21006281588427,92.2666753202137 L294.1700628158843,92.2666753202137 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M361.1741353554236,107.83336479761127 L364.69413535542355,114.23336479761127 L357.6541353554236,114.23336479761127 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M424.65820789496286,134.15362571705137 L428.17820789496284,140.55362571705137 L421.1382078949629,140.55362571705137 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M461.794009723655,150.9884383447178 L465.314009723655,157.3884383447178 L458.274009723655,157.3884383447178 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M609.1994613310786,223.26472230170006 L612.7194613310786,229.66472230170007 L605.6794613310786,229.66472230170007 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M86.80,335.64 L150.28,325.49 L234.21,149.59 L297.69,149.59 L361.17,149.59 L424.66,149.59 L461.79,182.50 L609.20,234.67" fill="none" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M86.80053866892148,331.8019234296983 L90.32053866892147,338.2019234296983 L83.28053866892148,338.2019234296983 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M150.28461120846075,321.6511034705075 L153.80461120846076,328.0511034705075 L146.76461120846074,328.0511034705075 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M234.205990276345,145.74879662472162 L237.72599027634502,152.14879662472163 L230.685990276345,152.14879662472163 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M297.6900628158843,145.74879662472162 L301.21006281588427,152.14879662472163 L294.1700628158843,152.14879662472163 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M361.1741353554236,145.74879662472162 L364.69413535542355,152.14879662472163 L357.6541353554236,152.14879662472163 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M424.65820789496286,145.74879662472162 L428.17820789496284,152.14879662472163 L421.1382078949629,152.14879662472163 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M461.794009723655,178.6614094839836 L465.314009723655,185.0614094839836 L458.274009723655,185.0614094839836 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M609.1994613310786,230.82666666666668 L612.7194613310786,237.2266666666667 L605.6794613310786,237.2266666666667 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="405" y="258" width="209" height="78" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="411" y1="270" x2="437" y2="270" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="424" cy="270" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="443" y="274">σ = 0, оплата кроком 1 с</text>
+<line x1="411" y1="288" x2="437" y2="288" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<circle cx="424" cy="288" r="3.2" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="443" y="292">σ = 0, оплата кроком 60 с</text>
+<line x1="411" y1="306" x2="437" y2="306" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<path d="M424,302.16 L427.52,308.56 L420.48,308.56 Z" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="443" y="310">σ = 1, оплата кроком 1 с</text>
+<line x1="411" y1="324" x2="437" y2="324" stroke="rgb(153,153,153)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<path d="M424,320.16 L427.52,326.56 L420.48,326.56 Z" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="443" y="328">σ = 1, оплата кроком 60 с</text>
+</svg>

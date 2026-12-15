@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "k": 250,
+      "official": 57,
+      "poolServer": 57,
+      "pulseServer": 57,
+      "poolMissRate": 0.0005,
+      "pulseMissRate": 0.0005,
+      "identical": true
+    },
+    {
+      "k": 500,
+      "official": 108,
+      "poolServer": 108,
+      "pulseServer": 108,
+      "poolMissRate": 0.000575,
+      "pulseMissRate": 0.000575,
+      "identical": true
+    },
+    {
+      "k": 1000,
+      "official": 209,
+      "poolServer": 209,
+      "pulseServer": 209,
+      "poolMissRate": 0.000735,
+      "pulseMissRate": 0.000735,
+      "identical": true
+    }
+  ],
+  "verdict": "confirmed"
+}

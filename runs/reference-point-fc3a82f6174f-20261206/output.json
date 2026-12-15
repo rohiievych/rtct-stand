@@ -1,0 +1,19 @@
+{
+  "epsMax": 0.0104511792856,
+  "mBoundary": 22.9901331157,
+  "mStar": 22,
+  "t1": 4.194304,
+  "deltaStar": 21.1303902314,
+  "aH": 0.00116508444444,
+  "kCrit": 858.306884766,
+  "tEvictHours": 3,
+  "tValidMin": 83.88608,
+  "burstToResident": 42.9153442383,
+  "detection6h": 0.938031195583,
+  "dailyCost1e6": {
+    "meanLoad": 1165.08444444,
+    "channels": 1222,
+    "rent": 295.62624,
+    "energy": 2.113929216
+  }
+}

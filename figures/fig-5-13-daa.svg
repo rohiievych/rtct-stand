@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="86.80053866892148" y1="16" x2="86.80053866892148" y2="344" stroke="#e3e3e3"/>
+<text x="86.80053866892148" y="362" text-anchor="middle">1</text>
+<line x1="297.6900628158843" y1="16" x2="297.6900628158843" y2="344" stroke="#e3e3e3"/>
+<text x="297.6900628158843" y="362" text-anchor="middle">10</text>
+<line x1="508.57958696284715" y1="16" x2="508.57958696284715" y2="344" stroke="#e3e3e3"/>
+<text x="508.57958696284715" y="362" text-anchor="middle">100</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">10</text>
+<line x1="74" y1="262" x2="622" y2="262" stroke="#e3e3e3"/>
+<text x="68" y="266" text-anchor="end">100</text>
+<line x1="74" y1="180" x2="622" y2="180" stroke="#e3e3e3"/>
+<text x="68" y="184" text-anchor="end">1000</text>
+<line x1="74" y1="98" x2="622" y2="98" stroke="#e3e3e3"/>
+<text x="68" y="102" text-anchor="end">10000</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">10<tspan baseline-shift="super" font-size="75%">5</tspan></text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">цільовий час розв’язання типового вузла, с</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">нижня межа вікна Δ<tspan dy="0.3em" font-size="75%">min</tspan><tspan dy="-0.3em">​</tspan>, с</text>
+<line x1="74" y1="294.6310807111071" x2="622" y2="294.6310807111071" stroke="black" stroke-dasharray="2,3"/>
+<text x="618" y="290.6310807111071" text-anchor="end" font-size="11">гранична вимога 40 с</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M86.80,291.80 L150.28,267.27 L234.21,232.21 L297.69,205.05 L361.17,185.40 L398.31,159.94 L461.79,142.08 L609.20,79.35" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="86.80053866892148" cy="291.8011462411451" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="150.28461120846075" cy="267.26719193586086" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="234.205990276345" cy="232.20782667593912" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="297.6900628158843" cy="205.04572145134168" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="361.1741353554236" cy="185.39908956966036" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="398.3099371841157" cy="159.93766440417656" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="461.794009723655" cy="142.0772045885497" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="609.1994613310786" cy="79.34681836425011" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<rect x="82" y="24" width="222.2" height="24" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="88" y1="36" x2="114" y2="36" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="101" cy="36" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="40">коригування лише складності</text>
+</svg>

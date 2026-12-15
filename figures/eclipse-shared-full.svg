@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="13">
+<rect width="640" height="400" fill="white"/>
+<line x1="91.25608872099467" y1="16" x2="91.25608872099467" y2="344" stroke="#e3e3e3"/>
+<text x="91.25608872099467" y="362" text-anchor="middle">1</text>
+<line x1="176.8373924806631" y1="16" x2="176.8373924806631" y2="344" stroke="#e3e3e3"/>
+<text x="176.8373924806631" y="362" text-anchor="middle">2</text>
+<line x1="289.96972231765824" y1="16" x2="289.96972231765824" y2="344" stroke="#e3e3e3"/>
+<text x="289.96972231765824" y="362" text-anchor="middle">5</text>
+<line x1="375.5510260773267" y1="16" x2="375.5510260773267" y2="344" stroke="#e3e3e3"/>
+<text x="375.5510260773267" y="362" text-anchor="middle">10</text>
+<line x1="461.13232983699515" y1="16" x2="461.13232983699515" y2="344" stroke="#e3e3e3"/>
+<text x="461.13232983699515" y="362" text-anchor="middle">20</text>
+<line x1="574.2646596739903" y1="16" x2="574.2646596739903" y2="344" stroke="#e3e3e3"/>
+<text x="574.2646596739903" y="362" text-anchor="middle">50</text>
+<line x1="74" y1="344" x2="622" y2="344" stroke="#e3e3e3"/>
+<text x="68" y="348" text-anchor="end">1</text>
+<line x1="74" y1="234.66666666666669" x2="622" y2="234.66666666666669" stroke="#e3e3e3"/>
+<text x="68" y="238.66666666666669" text-anchor="end">10</text>
+<line x1="74" y1="125.33333333333334" x2="622" y2="125.33333333333334" stroke="#e3e3e3"/>
+<text x="68" y="129.33333333333334" text-anchor="end">100</text>
+<line x1="74" y1="16" x2="622" y2="16" stroke="#e3e3e3"/>
+<text x="68" y="20" text-anchor="end">1000</text>
+<rect x="74" y="16" width="548" height="328" fill="none" stroke="black"/>
+<text x="348" y="386" text-anchor="middle">кількість жертв V</text>
+<text transform="translate(18,180) rotate(-90)" text-anchor="middle">мінімальна кількість каналів M</text>
+<clipPath id="plot"><rect x="74" y="16" width="548" height="328"/></clipPath>
+<path d="M91.26,344.00 L262.42,344.00 L433.58,311.09 L604.74,267.58" fill="none" stroke="rgb(140,140,140)" stroke-width="1.4" clip-path="url(#plot)"/>
+<rect x="88.05608872099467" y="340.8" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="259.21869624033155" y="340.8" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="430.38130375966847" y="307.8873871407381" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<rect x="601.5439112790052" y="264.3792795259286" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,311.09 L262.42,311.09 L433.58,311.09 L604.74,311.09" fill="none" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3" clip-path="url(#plot)"/>
+<path d="M91.25608872099467,307.2473871407381 L94.77608872099466,313.6473871407381 L87.73608872099467,313.6473871407381 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M262.41869624033154,307.2473871407381 L265.9386962403315,313.6473871407381 L258.89869624033156,313.6473871407381 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M433.58130375966846,307.2473871407381 L437.10130375966844,313.6473871407381 L430.0613037596685,313.6473871407381 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M604.7439112790053,307.2473871407381 L608.2639112790052,313.6473871407381 L601.2239112790053,313.6473871407381 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,311.09 L262.42,251.60 L433.58,191.16 L604.74,127.27" fill="none" stroke="rgb(0,0,0)" stroke-width="1.4" clip-path="url(#plot)"/>
+<circle cx="91.25608872099467" cy="311.0873871407381" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="262.41869624033154" cy="251.6026142917746" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="433.58130375966846" cy="191.1585590518572" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<circle cx="604.7439112790053" cy="127.27167852100717" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<path d="M91.26,322.04 L262.42,256.22 L433.58,190.39 L604.74,124.57" fill="none" stroke="rgb(128,128,128)" stroke-width="1" clip-path="url(#plot)"/>
+<rect x="82" y="24" width="228.79999999999998" height="78" fill="white" stroke="#999" stroke-width="0.6"/>
+<line x1="88" y1="36" x2="114" y2="36" stroke="rgb(140,140,140)" stroke-width="1.4"/>
+<rect x="97.8" y="32.8" width="6.4" height="6.4" fill="white" stroke="black" stroke-width="0.8"/>
+<text x="120" y="40">незалежна перевірка</text>
+<line x1="88" y1="54" x2="114" y2="54" stroke="rgb(77,77,77)" stroke-width="1.4" stroke-dasharray="6,3"/>
+<path d="M101,50.16 L104.52,56.56 L97.48,56.56 Z" fill="rgb(77,77,77)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="58">локальна спільна область</text>
+<line x1="88" y1="72" x2="114" y2="72" stroke="rgb(0,0,0)" stroke-width="1.4"/>
+<circle cx="101" cy="72" r="3.2" fill="rgb(0,0,0)" stroke="black" stroke-width="0.8"/>
+<text x="120" y="76">глобальна спільна область</text>
+<line x1="88" y1="90" x2="114" y2="90" stroke="rgb(128,128,128)" stroke-width="1"/>
+<text x="120" y="94">8·V/η (таблиця на 8 позицій)</text>
+</svg>
